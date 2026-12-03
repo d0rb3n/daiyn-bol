@@ -1,0 +1,9 @@
+# Xcode
+xcuserdata/
+DerivedData/
+*.xcuserstate
+build/
+.DS_Store
+
+# Raw OpenStreetMap downloads and geocoder cache (re-create with tools/*.py)
+data/osm/
