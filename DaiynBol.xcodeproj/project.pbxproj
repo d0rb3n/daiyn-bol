@@ -11,7 +11,11 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		D1A000000000000000000002 /* DaiynBol */ = {isa = PBXFileSystemSynchronizedRootGroup; path = DaiynBol; sourceTree = "<group>"; };
+		D1A000000000000000000002 /* DaiynBol */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DaiynBol;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */

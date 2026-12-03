@@ -1,0 +1,7228 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "source": "Перечень пунктов приема пострадавшего населения, ДЧС г. Алматы (23.01.2024), open-almaty.kz (опубл. 18.04.2024)",
+  "coordinates": "© OpenStreetMap contributors, ODbL 1.0",
+  "built": "2026-12-03"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.878597,
+     43.260696
+    ]
+   },
+   "properties": {
+    "id": "1",
+    "district": "Алатауский",
+    "name": "Общеобразовательная школа № 114",
+    "address": "ул. Коунрадская, 12а",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/379195828"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.843125,
+     43.271907
+    ]
+   },
+   "properties": {
+    "id": "2",
+    "district": "Алатауский",
+    "name": "Общеобразовательная школа № 149",
+    "address": "мкр. Айгерим-1, ул. Бенберина, 52",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/255503919"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.84038,
+     43.3125
+    ]
+   },
+   "properties": {
+    "id": "3",
+    "district": "Алатауский",
+    "name": "Общеобразовательная школа № 156",
+    "address": "мкр. Ужет, ул. Ауэзова, 48",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.84038,
+     43.3125
+    ]
+   },
+   "properties": {
+    "id": "4",
+    "district": "Алатауский",
+    "name": "Общеобразовательная школа № 160",
+    "address": "мкр. Карасу, ул. Заводская, 95",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.84038,
+     43.3125
+    ]
+   },
+   "properties": {
+    "id": "5",
+    "district": "Алатауский",
+    "name": "Общеобразовательная школа № 164",
+    "address": "мкр. Карасу, ул. Черемушки, 1",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.885876,
+     43.260316
+    ]
+   },
+   "properties": {
+    "id": "6",
+    "district": "Алатауский",
+    "name": "Общеобразовательная школа № 14",
+    "address": "ул. Усть-Каменогорская, 1",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/379194094"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.817395,
+     43.244468
+    ]
+   },
+   "properties": {
+    "id": "7",
+    "district": "Алатауский",
+    "name": "Общеобразовательная школа № 181",
+    "address": "мкр. Аккент, 19",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/420043905"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.84038,
+     43.3125
+    ]
+   },
+   "properties": {
+    "id": "8",
+    "district": "Алатауский",
+    "name": "Общеобразовательная школа № 185",
+    "address": "мкр. Алгабас, ул. Байдибек би, 16",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.792552,
+     43.246794
+    ]
+   },
+   "properties": {
+    "id": "9",
+    "district": "Алатауский",
+    "name": "Общеобразовательная школа № 184",
+    "address": "мкр. Теректы, ул. Мектеп, 6",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149158405"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.852503,
+     43.297746
+    ]
+   },
+   "properties": {
+    "id": "10",
+    "district": "Алатауский",
+    "name": "Общеобразовательная школа № 26",
+    "address": "ул. Жанкожа Батыр, 202",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/275446465"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.846536,
+     43.250807
+    ]
+   },
+   "properties": {
+    "id": "11",
+    "district": "Алатауский",
+    "name": "Общеобразовательная школа № 82",
+    "address": "ул. Ахрименко, 4",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1150118131"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.851958,
+     43.25581
+    ]
+   },
+   "properties": {
+    "id": "12",
+    "district": "Алатауский",
+    "name": "Общеобразовательная школа № 91",
+    "address": "ул. Докучаева, 31а",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1150118130"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.879875,
+     43.281166
+    ]
+   },
+   "properties": {
+    "id": "13",
+    "district": "Алатауский",
+    "name": "Общеобразовательная школа № 151",
+    "address": "ул. Новая Садовая, 100а",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1148796131"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.84038,
+     43.3125
+    ]
+   },
+   "properties": {
+    "id": "14",
+    "district": "Алатауский",
+    "name": "Школа-гимназия № 152",
+    "address": "мкр. Улжан-1, ул. Жалайыр, 48",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.834811,
+     43.251149
+    ]
+   },
+   "properties": {
+    "id": "15",
+    "district": "Алатауский",
+    "name": "Общеобразовательная школа № 154",
+    "address": "мкр. Акбулак, ул. Шарипова, 38",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1148799124"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.899446,
+     43.338195
+    ]
+   },
+   "properties": {
+    "id": "16",
+    "district": "Алатауский",
+    "name": "Общеобразовательная школа № 179",
+    "address": "мкр. Карасу, ул. Шаяхметова, 17/8",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1148868582"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.840414,
+     43.312266
+    ]
+   },
+   "properties": {
+    "id": "17",
+    "district": "Алатауский",
+    "name": "Общеобразовательная школа № 180",
+    "address": "мкр. Саялы, ул. Аккайнар, 7",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/461135856"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.84038,
+     43.3125
+    ]
+   },
+   "properties": {
+    "id": "18",
+    "district": "Алатауский",
+    "name": "Общеобразовательная школа № 182",
+    "address": "мкр. Зердели, 1/65",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.84038,
+     43.3125
+    ]
+   },
+   "properties": {
+    "id": "19",
+    "district": "Алатауский",
+    "name": "Общеобразовательная школа № 196",
+    "address": "пос. Рахат, ул. Сулейменова, 15",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.872198,
+     43.259907
+    ]
+   },
+   "properties": {
+    "id": "20",
+    "district": "Алатауский",
+    "name": "Лицей № 166",
+    "address": "ул. Горняцкая, 5",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1148885095"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.861312,
+     43.297163
+    ]
+   },
+   "properties": {
+    "id": "21",
+    "district": "Алатауский",
+    "name": "Школа-лицей № 169",
+    "address": "мкр. Шанырак-1, ул. Утемисова, 109",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1120399117"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.814972,
+     43.249387
+    ]
+   },
+   "properties": {
+    "id": "22",
+    "district": "Алатауский",
+    "name": "Лицей № 178",
+    "address": "мкр. Акбулак, ул. Суаткол, 41",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149017313"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.84038,
+     43.3125
+    ]
+   },
+   "properties": {
+    "id": "23",
+    "district": "Алатауский",
+    "name": "Общеобразовательная школа № 150",
+    "address": "мкр. Заря-Востока, ул. Биянху, 87",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.859964,
+     43.270218
+    ]
+   },
+   "properties": {
+    "id": "24",
+    "district": "Алатауский",
+    "name": "Общеобразовательная школа № 41",
+    "address": "ул. Тумар, 14",
+    "kind": "school",
+    "method": "street",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.842061,
+     43.348018
+    ]
+   },
+   "properties": {
+    "id": "25",
+    "district": "Алатауский",
+    "name": "Гимназия № 39",
+    "address": "ул. Саттаровой, 56",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "id": "26",
+    "district": "Алатауский",
+    "name": "Республиканская специализированная школа-интернат-колледж олимпийского резерва",
+    "address": "мкр. Шанырак-1, ул. Утемисова, 71",
+    "kind": "college",
+    "method": "none",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.810168,
+     43.281593
+    ]
+   },
+   "properties": {
+    "id": "27",
+    "district": "Алатауский",
+    "name": "Алматинский автомобильно-дорожный колледж",
+    "address": "ул. Монке Би, 11",
+    "kind": "college",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.844847,
+     43.27194
+    ]
+   },
+   "properties": {
+    "id": "28",
+    "district": "Алатауский",
+    "name": "Общеобразовательная школа № 171",
+    "address": "ул. Бенберина, 52/1",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/255503923"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.816326,
+     43.257302
+    ]
+   },
+   "properties": {
+    "id": "29",
+    "district": "Алатауский",
+    "name": "Школа-гимназия № 201",
+    "address": "мкр. Нуркент, 12",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149037659"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.84038,
+     43.3125
+    ]
+   },
+   "properties": {
+    "id": "30",
+    "district": "Алатауский",
+    "name": "Общеобразовательная школа № 204",
+    "address": "мкр. Саялы, ул. Аккайнар, 3",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.84038,
+     43.3125
+    ]
+   },
+   "properties": {
+    "id": "31",
+    "district": "Алатауский",
+    "name": "Общеобразовательная школа № 205",
+    "address": "мкр. Томирис, ул. Центральная, 120",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "id": "32",
+    "district": "Алатауский",
+    "name": "Ясли-сад № 1",
+    "address": "мкр. Ожет, ул. Ауэзова, 2",
+    "kind": "kindergarten",
+    "method": "none",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.884225,
+     43.262611
+    ]
+   },
+   "properties": {
+    "id": "33",
+    "district": "Алатауский",
+    "name": "Ясли-сад № 4",
+    "address": "ул. Памирская, 6",
+    "kind": "kindergarten",
+    "method": "street",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.838991,
+     43.24892
+    ]
+   },
+   "properties": {
+    "id": "34",
+    "district": "Алатауский",
+    "name": "Ясли-сад № 31",
+    "address": "пр. Рыскулова, 284",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1149017324"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.813893,
+     43.257272
+    ]
+   },
+   "properties": {
+    "id": "35",
+    "district": "Алатауский",
+    "name": "Ясли-сад № 37",
+    "address": "мкр. Нуркент, 13",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/713787471"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "id": "36",
+    "district": "Алатауский",
+    "name": "Детский сад № 76",
+    "address": "мкр. Теректи, ул. Актилек, 10/1",
+    "kind": "kindergarten",
+    "method": "none",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.839748,
+     43.311372
+    ]
+   },
+   "properties": {
+    "id": "37",
+    "district": "Алатауский",
+    "name": "Ясли-сад № 78",
+    "address": "мкр. Саялы, ул. Ак-кайнар, 5",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/461135857"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.79969,
+     43.247478
+    ]
+   },
+   "properties": {
+    "id": "38",
+    "district": "Алатауский",
+    "name": "Ясли-сад № 84",
+    "address": "мкр. Алгабас, ул. Алдияр, 16/1",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1148789298"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.820531,
+     43.279577
+    ]
+   },
+   "properties": {
+    "id": "39",
+    "district": "Алатауский",
+    "name": "Ясли-сад № 120",
+    "address": "мкр. Зерделі, 1/35",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1148872851"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.886013,
+     43.259597
+    ]
+   },
+   "properties": {
+    "id": "40",
+    "district": "Алатауский",
+    "name": "Ясли-сад № 130",
+    "address": "ул. Усть-Каменогорская, 1/1",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/740656368"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.825905,
+     43.282658
+    ]
+   },
+   "properties": {
+    "id": "41",
+    "district": "Алатауский",
+    "name": "Детский сад № 148",
+    "address": "мкр. Зердели, 1/121",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1020629789"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.818158,
+     43.244585
+    ]
+   },
+   "properties": {
+    "id": "42",
+    "district": "Алатауский",
+    "name": "Детский сад № 150",
+    "address": "мкр. Аккент, 19А",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/498929880"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.821087,
+     43.279924
+    ]
+   },
+   "properties": {
+    "id": "43",
+    "district": "Алатауский",
+    "name": "Детский сад № 153",
+    "address": "мкр. Зерделі, 31",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1148872852"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.861212,
+     43.297714
+    ]
+   },
+   "properties": {
+    "id": "44",
+    "district": "Алатауский",
+    "name": "Детский сад № 161",
+    "address": "мкр. Шанырак-1, ул. Утемисулы, 109Б",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/463092908"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.85312,
+     43.305878
+    ]
+   },
+   "properties": {
+    "id": "45",
+    "district": "Алатауский",
+    "name": "Ясли-сад № 164",
+    "address": "ул. Жанкожа батыра, 193",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1184661505"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.872209,
+     43.299503
+    ]
+   },
+   "properties": {
+    "id": "46",
+    "district": "Алатауский",
+    "name": "Ясли-сад № 165",
+    "address": "мкр. Улжан-1, ул. Жалайыри, 46",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/271743347"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.875471,
+     43.312448
+    ]
+   },
+   "properties": {
+    "id": "47",
+    "district": "Алатауский",
+    "name": "Ясли-сад № 168",
+    "address": "мкр. Дархан, 20/2",
+    "kind": "kindergarten",
+    "method": "street",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.901736,
+     43.337463
+    ]
+   },
+   "properties": {
+    "id": "48",
+    "district": "Алатауский",
+    "name": "Ясли-сад № 177",
+    "address": "ул. Новая, 255",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/425368713"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.839144,
+     43.306178
+    ]
+   },
+   "properties": {
+    "id": "49",
+    "district": "Алатауский",
+    "name": "Ясли-сад № 183",
+    "address": "мкр. Саялы, 50",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1149036943"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.818073,
+     43.262315
+    ]
+   },
+   "properties": {
+    "id": "50",
+    "district": "Алатауский",
+    "name": "Алматы Арена (ТОО «M-Line Property Management»)",
+    "address": "мкр. Нуркент, 7",
+    "kind": "venue",
+    "method": "osm",
+    "osm_id": "way/448941080"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.811194,
+     43.252973
+    ]
+   },
+   "properties": {
+    "id": "51",
+    "district": "Алатауский",
+    "name": "Школа-гимназия № 209",
+    "address": "мкр. Ботакоз, 2",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1019998636"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.922307,
+     43.248865
+    ]
+   },
+   "properties": {
+    "id": "52",
+    "district": "Алмалинский",
+    "name": "Школа-гимназия № 8",
+    "address": "ул. Шарипова, 105А",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.930736,
+     43.260144
+    ]
+   },
+   "properties": {
+    "id": "53",
+    "district": "Алмалинский",
+    "name": "Гимназия № 15",
+    "address": "ул. Гоголя, 133",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.920957,
+     43.259274
+    ]
+   },
+   "properties": {
+    "id": "54",
+    "district": "Алмалинский",
+    "name": "Общеобразовательная школа № 16",
+    "address": "ул. Шарипова, 26/27",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/50876170"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.892191,
+     43.246545
+    ]
+   },
+   "properties": {
+    "id": "55",
+    "district": "Алмалинский",
+    "name": "Гимназия № 18",
+    "address": "ул. Радостовца, 38",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/874771934"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.915042,
+     43.258331
+    ]
+   },
+   "properties": {
+    "id": "56",
+    "district": "Алмалинский",
+    "name": "Лицей № 24",
+    "address": "ул. Гоголя, 187",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149160902"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.937667,
+     43.248401
+    ]
+   },
+   "properties": {
+    "id": "57",
+    "district": "Алмалинский",
+    "name": "Гимназия № 25",
+    "address": "ул. Кабанбай батыра, 128",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/51008119"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.874806,
+     43.253519
+    ]
+   },
+   "properties": {
+    "id": "58",
+    "district": "Алмалинский",
+    "name": "Гимназия № 34",
+    "address": "ул. Брусиловского, 15",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149172429"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.930546,
+     43.247695
+    ]
+   },
+   "properties": {
+    "id": "59",
+    "district": "Алмалинский",
+    "name": "Гимназия № 36 имени Б. Атыханулы",
+    "address": "ул. Масанчи, 70",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149175904"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.938961,
+     43.253839
+    ]
+   },
+   "properties": {
+    "id": "60",
+    "district": "Алмалинский",
+    "name": "Специализированный лицей № 39",
+    "address": "ул. Толе би, 74",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149181758"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.909227,
+     43.24958
+    ]
+   },
+   "properties": {
+    "id": "61",
+    "district": "Алмалинский",
+    "name": "Гимназия № 46",
+    "address": "ул. Карасай батыра, 157",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.944922,
+     43.262273
+    ]
+   },
+   "properties": {
+    "id": "62",
+    "district": "Алмалинский",
+    "name": "Казахстанско-Российская специализированная школа-лицей № 54 имени И.В. Панфилова",
+    "address": "пр. Жибек жолы, 73",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.9031,
+     43.249643
+    ]
+   },
+   "properties": {
+    "id": "63",
+    "district": "Алмалинский",
+    "name": "Общеобразовательная школа № 55",
+    "address": "ул. Ауэзова, 36",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.881215,
+     43.254565
+    ]
+   },
+   "properties": {
+    "id": "64",
+    "district": "Алмалинский",
+    "name": "Общеобразовательная школа № 58",
+    "address": "ул. Т. Озала, 30",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/379197396"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.888372,
+     43.242533
+    ]
+   },
+   "properties": {
+    "id": "65",
+    "district": "Алмалинский",
+    "name": "Общеобразовательная школа № 67",
+    "address": "ул. Розыбакиева, 31в",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/246180563"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.879031,
+     43.256237
+    ]
+   },
+   "properties": {
+    "id": "66",
+    "district": "Алмалинский",
+    "name": "Гимназия № 62 имени Ш. Смаханулы",
+    "address": "ул. Туркебаева, 4",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.880352,
+     43.24336
+    ]
+   },
+   "properties": {
+    "id": "67",
+    "district": "Алмалинский",
+    "name": "Общеобразовательная школа № 75",
+    "address": "ул. Туркебаева, 176",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149371227"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.896964,
+     43.248851
+    ]
+   },
+   "properties": {
+    "id": "68",
+    "district": "Алмалинский",
+    "name": "Гимназия № 79",
+    "address": "ул. Жарокова, 9",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/871924702"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.937249,
+     43.267376
+    ]
+   },
+   "properties": {
+    "id": "69",
+    "district": "Алмалинский",
+    "name": "Специализированная школа-лицей № 90",
+    "address": "ул. Чайковского, 28",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/160867852"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.920697,
+     43.25701
+    ]
+   },
+   "properties": {
+    "id": "70",
+    "district": "Алмалинский",
+    "name": "Общеобразовательная школа № 95",
+    "address": "ул. Шарипова, 53",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.870412,
+     43.253417
+    ]
+   },
+   "properties": {
+    "id": "71",
+    "district": "Алмалинский",
+    "name": "Общеобразовательная школа № 96",
+    "address": "ул. Тлендиева, 35",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149340392"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.938586,
+     43.24359
+    ]
+   },
+   "properties": {
+    "id": "72",
+    "district": "Алмалинский",
+    "name": "Гимназия № 120",
+    "address": "ул. Курмангазы, 76",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149373146"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.87041,
+     43.253657
+    ]
+   },
+   "properties": {
+    "id": "73",
+    "district": "Алмалинский",
+    "name": "Общеобразовательная школа № 124",
+    "address": "ул. Богенбай батыра, 260",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.899726,
+     43.245676
+    ]
+   },
+   "properties": {
+    "id": "74",
+    "district": "Алмалинский",
+    "name": "Общеобразовательная школа № 128",
+    "address": "ул. Жарокова, 18",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/871929769"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.899871,
+     43.242114
+    ]
+   },
+   "properties": {
+    "id": "75",
+    "district": "Алмалинский",
+    "name": "Лицей № 134",
+    "address": "ул. Жарокова, 24",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "node/507238037"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.900851,
+     43.242177
+    ]
+   },
+   "properties": {
+    "id": "76",
+    "district": "Алмалинский",
+    "name": "Общеобразовательная школа № 135",
+    "address": "ул. Клочкова, 49",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "node/1456146576"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.87041,
+     43.253657
+    ]
+   },
+   "properties": {
+    "id": "77",
+    "district": "Алмалинский",
+    "name": "Школа-гимназия № 136",
+    "address": "ул. Байзакова, 130",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.877723,
+     43.25063
+    ]
+   },
+   "properties": {
+    "id": "78",
+    "district": "Алмалинский",
+    "name": "Школа-гимназия № 144",
+    "address": "ул. Туркебаева, 93",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149394403"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.933547,
+     43.252857
+    ]
+   },
+   "properties": {
+    "id": "79",
+    "district": "Алмалинский",
+    "name": "Школа-гимназия № 147",
+    "address": "пр. Абылай хана, 20",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.87041,
+     43.253657
+    ]
+   },
+   "properties": {
+    "id": "80",
+    "district": "Алмалинский",
+    "name": "Общеобразовательная школа № 167",
+    "address": "ул. Тургут Озала, 45",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.87041,
+     43.253657
+    ]
+   },
+   "properties": {
+    "id": "81",
+    "district": "Алмалинский",
+    "name": "Дом школьников № 2",
+    "address": "ул. Жамбыла, 170а",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.936185,
+     43.246851
+    ]
+   },
+   "properties": {
+    "id": "82",
+    "district": "Алмалинский",
+    "name": "Стадион «Динамо»",
+    "address": "ул. Наурызбай батыра, 93/79",
+    "kind": "venue",
+    "method": "osm",
+    "osm_id": "relation/3206884"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.880747,
+     43.237703
+    ]
+   },
+   "properties": {
+    "id": "83",
+    "district": "Алмалинский",
+    "name": "ТОО «Спортивно-культурный комплекс»",
+    "address": "пр. Абая, 159",
+    "kind": "venue",
+    "method": "street",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.933565,
+     43.244177
+    ]
+   },
+   "properties": {
+    "id": "84",
+    "district": "Алмалинский",
+    "name": "Ясли-сад № 16",
+    "address": "пр. Сейфуллина, 587",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1149348722"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.870878,
+     43.251189
+    ]
+   },
+   "properties": {
+    "id": "85",
+    "district": "Алмалинский",
+    "name": "Ясли-сад № 9",
+    "address": "ул. Тлендиева, 57",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1149339443"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.897414,
+     43.249434
+    ]
+   },
+   "properties": {
+    "id": "86",
+    "district": "Алмалинский",
+    "name": "Коррекционный ясли-сад № 13",
+    "address": "ул. Тлендиева, 2/1",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.943022,
+     43.247325
+    ]
+   },
+   "properties": {
+    "id": "87",
+    "district": "Алмалинский",
+    "name": "Ясли-сад № 20",
+    "address": "пр. Абылай хана, 102",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1149339442"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.891915,
+     43.241842
+    ]
+   },
+   "properties": {
+    "id": "88",
+    "district": "Алмалинский",
+    "name": "Алматинский колледж полиграфии",
+    "address": "ул. Шевченко, 202",
+    "kind": "college",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.921503,
+     43.267216
+    ]
+   },
+   "properties": {
+    "id": "89",
+    "district": "Алмалинский",
+    "name": "Алматинский колледж моды и дизайна",
+    "address": "пр. Райымбека, 174",
+    "kind": "college",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.929117,
+     43.247245
+    ]
+   },
+   "properties": {
+    "id": "90",
+    "district": "Алмалинский",
+    "name": "Алматинское хореографическое училище им. А. Селезнева",
+    "address": "ул. Жамбыла, 101",
+    "kind": "college",
+    "method": "osm",
+    "osm_id": "way/1149341911"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.907061,
+     43.240946
+    ]
+   },
+   "properties": {
+    "id": "91",
+    "district": "Алмалинский",
+    "name": "Алматинский музыкальный колледж имени П. Чайковского",
+    "address": "ул. Манаса, 13",
+    "kind": "college",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.923089,
+     43.25375
+    ]
+   },
+   "properties": {
+    "id": "92",
+    "district": "Алмалинский",
+    "name": "Евразийский технологический университет",
+    "address": "ул. Толе би, 109",
+    "kind": "university",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.897414,
+     43.249434
+    ]
+   },
+   "properties": {
+    "id": "93",
+    "district": "Алмалинский",
+    "name": "Ясли-сад № 30",
+    "address": "ул. Панфилова, 49/1",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.925933,
+     43.261133
+    ]
+   },
+   "properties": {
+    "id": "94",
+    "district": "Алмалинский",
+    "name": "Ясли-сад № 43",
+    "address": "ул. Байтурсынова, 4а",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1149576750"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.921077,
+     43.242521
+    ]
+   },
+   "properties": {
+    "id": "95",
+    "district": "Алмалинский",
+    "name": "Ясли-сад № 139",
+    "address": "ул. Мукатаева, 99",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.934284,
+     43.267081
+    ]
+   },
+   "properties": {
+    "id": "96",
+    "district": "Алмалинский",
+    "name": "Колледж Международной Академии Бизнеса",
+    "address": "ул. Наурызбай батыра, 9",
+    "kind": "university",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.92624,
+     43.241755
+    ]
+   },
+   "properties": {
+    "id": "97",
+    "district": "Алмалинский",
+    "name": "Казахская академия спорта и туризма",
+    "address": "пр. Абая, 85",
+    "kind": "university",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.931731,
+     43.2531
+    ]
+   },
+   "properties": {
+    "id": "98",
+    "district": "Алмалинский",
+    "name": "КазНМУ им. С.Д. Асфендиярова",
+    "address": "ул. Толе би, 94",
+    "kind": "university",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.923479,
+     43.252131
+    ]
+   },
+   "properties": {
+    "id": "99",
+    "district": "Алмалинский",
+    "name": "Специализированная школа-интернат для одаренных в спорте детей",
+    "address": "ул. Досмухамедова, 61",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.905748,
+     43.241338
+    ]
+   },
+   "properties": {
+    "id": "100",
+    "district": "Алмалинский",
+    "name": "Республиканская казахская специализированная музыкальная школа-интернат для одаренных детей",
+    "address": "ул. Ауэзова, 66/5",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.935987,
+     43.253721
+    ]
+   },
+   "properties": {
+    "id": "101",
+    "district": "Алмалинский",
+    "name": "КазУМОиМЯ имени Абылай хана",
+    "address": "ул. Толе би, 84",
+    "kind": "university",
+    "method": "osm",
+    "osm_id": "node/864616522"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.944472,
+     43.251807
+    ]
+   },
+   "properties": {
+    "id": "102",
+    "district": "Алмалинский",
+    "name": "Казахская национальная академия искусств имени Т.К. Жургенова",
+    "address": "ул. Панфилова, 127",
+    "kind": "university",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.922298,
+     43.257952
+    ]
+   },
+   "properties": {
+    "id": "103",
+    "district": "Алмалинский",
+    "name": "Алматинский экономический колледж",
+    "address": "ул. Гоголя, 124",
+    "kind": "college",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.93122,
+     43.245727
+    ]
+   },
+   "properties": {
+    "id": "104",
+    "district": "Алмалинский",
+    "name": "Алматинский государственный бизнес колледж",
+    "address": "ул. Шевченко, 95",
+    "kind": "college",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.928805,
+     43.246407
+    ]
+   },
+   "properties": {
+    "id": "105",
+    "district": "Алмалинский",
+    "name": "Алматинский государственный колледж транспорта и коммуникаций",
+    "address": "ул. Жамбыла, 102",
+    "kind": "college",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.909361,
+     43.248267
+    ]
+   },
+   "properties": {
+    "id": "106",
+    "district": "Алмалинский",
+    "name": "Авторская школа Жании Аубакировой",
+    "address": "ул. Карасай батыра, 140",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.908892,
+     43.244277
+    ]
+   },
+   "properties": {
+    "id": "107",
+    "district": "Алмалинский",
+    "name": "Ясли-сад № 6",
+    "address": "ул. Жамбыла, 176г",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.901314,
+     43.246173
+    ]
+   },
+   "properties": {
+    "id": "108",
+    "district": "Алмалинский",
+    "name": "Ясли-сад № 7",
+    "address": "ул. Клочкова, 26",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.89153,
+     43.248863
+    ]
+   },
+   "properties": {
+    "id": "109",
+    "district": "Алмалинский",
+    "name": "Ясли-сад № 14",
+    "address": "ул. Радостовца, 14",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1149038819"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.897422,
+     43.249364
+    ]
+   },
+   "properties": {
+    "id": "110",
+    "district": "Алмалинский",
+    "name": "Ясли-сад № 132",
+    "address": "ул. Карасай батыра, 205/1",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/365956057"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.921077,
+     43.242521
+    ]
+   },
+   "properties": {
+    "id": "111",
+    "district": "Алмалинский",
+    "name": "Ясли-сад № 12",
+    "address": "ул. Курмангазы, 120",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1456436657"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.936169,
+     43.263765
+    ]
+   },
+   "properties": {
+    "id": "112",
+    "district": "Алмалинский",
+    "name": "Ясли-сад № 93",
+    "address": "ул. Чайковского, 33",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1149373143"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.897682,
+     43.241871
+    ]
+   },
+   "properties": {
+    "id": "113",
+    "district": "Алмалинский",
+    "name": "Ясли-сад № 10",
+    "address": "ул. Шевченко, 186а",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1197019816"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.921077,
+     43.242521
+    ]
+   },
+   "properties": {
+    "id": "114",
+    "district": "Алмалинский",
+    "name": "Ясли-сад № 18",
+    "address": "ул. Карасай батыра, 82",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.886055,
+     43.25208
+    ]
+   },
+   "properties": {
+    "id": "115",
+    "district": "Алмалинский",
+    "name": "Ясли-сад № 3",
+    "address": "ул. Аносова, 48",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.875125,
+     43.251819
+    ]
+   },
+   "properties": {
+    "id": "116",
+    "district": "Алмалинский",
+    "name": "Ясли-сад № 8",
+    "address": "ул. Брусиловского, 19",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.881473,
+     43.252985
+    ]
+   },
+   "properties": {
+    "id": "117",
+    "district": "Алмалинский",
+    "name": "Ясли-сад № 74",
+    "address": "ул. Тургут Озала, 68",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/616746399"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.874674,
+     43.254302
+    ]
+   },
+   "properties": {
+    "id": "118",
+    "district": "Алмалинский",
+    "name": "Ясли-сад № 133",
+    "address": "ул. Брусиловского, 15/1",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1149172430"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.870049,
+     43.252806
+    ]
+   },
+   "properties": {
+    "id": "119",
+    "district": "Алмалинский",
+    "name": "Ясли-сад № 181",
+    "address": "ул. Тлендиева, 35/1",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1149340390"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.881527,
+     43.255257
+    ]
+   },
+   "properties": {
+    "id": "120",
+    "district": "Алмалинский",
+    "name": "Ясли-сад № 182",
+    "address": "ул. Тургут Озала, 30",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1148885099"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.908416,
+     43.256279
+    ]
+   },
+   "properties": {
+    "id": "121",
+    "district": "Алмалинский",
+    "name": "Ясли-сад № 22",
+    "address": "ул. Чокина, 127",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/735547317"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.87041,
+     43.253657
+    ]
+   },
+   "properties": {
+    "id": "122",
+    "district": "Алмалинский",
+    "name": "Специализированная детско-юношеская школа Олимпийского резерва № 2",
+    "address": "ул. Брусиловского, 134а",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.842708,
+     43.223114
+    ]
+   },
+   "properties": {
+    "id": "123",
+    "district": "Ауэзовский",
+    "name": "Общеобразовательная школа № 97",
+    "address": "мкр. 1, 76а",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.878025,
+     43.214932
+    ]
+   },
+   "properties": {
+    "id": "124",
+    "district": "Ауэзовский",
+    "name": "Общеобразовательная школа № 72",
+    "address": "ул. Сулейменова, 16",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/441287608"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.83871,
+     43.229372
+    ]
+   },
+   "properties": {
+    "id": "125",
+    "district": "Ауэзовский",
+    "name": "Школа-гимназия № 132",
+    "address": "мкр. Аксай-4, 107",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1337327494"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.85799,
+     43.250045
+    ]
+   },
+   "properties": {
+    "id": "126",
+    "district": "Ауэзовский",
+    "name": "Школа-гимназия № 130",
+    "address": "мкр. Тастак-1, 26а",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1150118125"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.836275,
+     43.234823
+    ]
+   },
+   "properties": {
+    "id": "127",
+    "district": "Ауэзовский",
+    "name": "Общеобразовательная школа № 121",
+    "address": "мкр. Аксай-2, 69а",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1150115609"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.868568,
+     43.217196
+    ]
+   },
+   "properties": {
+    "id": "128",
+    "district": "Ауэзовский",
+    "name": "Школа-гимназия № 1",
+    "address": "мкр. 10, 23г",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.860815,
+     43.212334
+    ]
+   },
+   "properties": {
+    "id": "129",
+    "district": "Ауэзовский",
+    "name": "Школа-гимназия № 5",
+    "address": "мкр. 9, 16",
+    "kind": "school",
+    "method": "street",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.863287,
+     43.219485
+    ]
+   },
+   "properties": {
+    "id": "130",
+    "district": "Ауэзовский",
+    "name": "Школа-гимназия № 6",
+    "address": "мкр. 5, 49а",
+    "kind": "school",
+    "method": "street",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.875503,
+     43.220998
+    ]
+   },
+   "properties": {
+    "id": "131",
+    "district": "Ауэзовский",
+    "name": "Школа-гимназия № 13",
+    "address": "мкр. 11, 36",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149017334"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.833113,
+     43.237583
+    ]
+   },
+   "properties": {
+    "id": "132",
+    "district": "Ауэзовский",
+    "name": "Общеобразовательная школа № 42",
+    "address": "мкр. Аксай-2, 33",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/384476141"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.858726,
+     43.220415
+    ]
+   },
+   "properties": {
+    "id": "133",
+    "district": "Ауэзовский",
+    "name": "Школа-гимназия № 86 имени Г. Мусрепова",
+    "address": "мкр. 6, 63",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1184647469"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.863591,
+     43.221227
+    ]
+   },
+   "properties": {
+    "id": "134",
+    "district": "Ауэзовский",
+    "name": "Общеобразовательная школа № 9",
+    "address": "мкр. 12, 18",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.857809,
+     43.23338
+    ]
+   },
+   "properties": {
+    "id": "135",
+    "district": "Ауэзовский",
+    "name": "Общеобразовательная школа № 104",
+    "address": "мкр. 2, 59",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/483396964"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.847362,
+     43.213409
+    ]
+   },
+   "properties": {
+    "id": "136",
+    "district": "Ауэзовский",
+    "name": "Гимназия № 111",
+    "address": "мкр. 1, 37б",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.859868,
+     43.221678
+    ]
+   },
+   "properties": {
+    "id": "137",
+    "district": "Ауэзовский",
+    "name": "Школа-гимназия № 113",
+    "address": "мкр. 6, 51",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1184647464"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.868662,
+     43.225487
+    ]
+   },
+   "properties": {
+    "id": "138",
+    "district": "Ауэзовский",
+    "name": "Общеобразовательная школа № 116",
+    "address": "мкр. 8, 46",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/27082433"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.842708,
+     43.223114
+    ]
+   },
+   "properties": {
+    "id": "139",
+    "district": "Ауэзовский",
+    "name": "Общеобразовательная школа № 117",
+    "address": "мкр. Жетысу-2, 8б",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1150111518"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.851458,
+     43.22638
+    ]
+   },
+   "properties": {
+    "id": "140",
+    "district": "Ауэзовский",
+    "name": "Школа-гимназия № 122",
+    "address": "мкр. 3, 52",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/298903370"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.827587,
+     43.233961
+    ]
+   },
+   "properties": {
+    "id": "141",
+    "district": "Ауэзовский",
+    "name": "Школа-гимназия № 123",
+    "address": "мкр. Аксай-3а, 54",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1150115631"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.841077,
+     43.227676
+    ]
+   },
+   "properties": {
+    "id": "142",
+    "district": "Ауэзовский",
+    "name": "Специализированный лицей № 126",
+    "address": "мкр. Аксай-4, 66",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/27083029"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.847362,
+     43.213409
+    ]
+   },
+   "properties": {
+    "id": "143",
+    "district": "Ауэзовский",
+    "name": "Общеобразовательная школа № 127",
+    "address": "ул. Токтабаева, 64",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.846756,
+     43.211785
+    ]
+   },
+   "properties": {
+    "id": "144",
+    "district": "Ауэзовский",
+    "name": "Лицей № 173",
+    "address": "мкр. Мамыр-1, 21",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1329350303"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.830929,
+     43.240973
+    ]
+   },
+   "properties": {
+    "id": "145",
+    "district": "Ауэзовский",
+    "name": "Школа-гимназия № 133",
+    "address": "мкр. Аксай-1, 26",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/628977057"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.836128,
+     43.221604
+    ]
+   },
+   "properties": {
+    "id": "146",
+    "district": "Ауэзовский",
+    "name": "Школа-гимназия № 153",
+    "address": "ул. Садвакасова, 27",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1156505372"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.855058,
+     43.199736
+    ]
+   },
+   "properties": {
+    "id": "147",
+    "district": "Ауэзовский",
+    "name": "Гимназия № 175",
+    "address": "ул. Шаймерденова, 21",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149587504"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.870756,
+     43.227067
+    ]
+   },
+   "properties": {
+    "id": "148",
+    "district": "Ауэзовский",
+    "name": "Коррекционный ясли-сад № 24",
+    "address": "мкр. 2, 57",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.870756,
+     43.227067
+    ]
+   },
+   "properties": {
+    "id": "149",
+    "district": "Ауэзовский",
+    "name": "Ясли-сад № 36",
+    "address": "мкр. 7, 26",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.849475,
+     43.232267
+    ]
+   },
+   "properties": {
+    "id": "150",
+    "district": "Ауэзовский",
+    "name": "Санаторный ясли-сад № 25",
+    "address": "мкр. 1, 64а",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/359982675"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.835927,
+     43.242258
+    ]
+   },
+   "properties": {
+    "id": "151",
+    "district": "Ауэзовский",
+    "name": "Ясли-сад № 28",
+    "address": "мкр. Аксай-1, 9",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1149017322"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.870756,
+     43.227067
+    ]
+   },
+   "properties": {
+    "id": "152",
+    "district": "Ауэзовский",
+    "name": "Ясли-сад № 33",
+    "address": "мкр. 3, 32а",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.855415,
+     43.220029
+    ]
+   },
+   "properties": {
+    "id": "153",
+    "district": "Ауэзовский",
+    "name": "Ясли-сад № 35",
+    "address": "мкр. 6, 8а",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1412433381"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.870756,
+     43.227067
+    ]
+   },
+   "properties": {
+    "id": "154",
+    "district": "Ауэзовский",
+    "name": "Ясли-сад № 39",
+    "address": "мкр. 8, 42",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.870756,
+     43.227067
+    ]
+   },
+   "properties": {
+    "id": "155",
+    "district": "Ауэзовский",
+    "name": "Ясли-сад № 42",
+    "address": "мкр. 9, 38",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.873848,
+     43.221421
+    ]
+   },
+   "properties": {
+    "id": "156",
+    "district": "Ауэзовский",
+    "name": "Ясли-сад № 46",
+    "address": "мкр. 11, 34а",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1149017331"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.870756,
+     43.227067
+    ]
+   },
+   "properties": {
+    "id": "157",
+    "district": "Ауэзовский",
+    "name": "Ясли-сад № 48",
+    "address": "мкр. 10а, 4а",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.864385,
+     43.232266
+    ]
+   },
+   "properties": {
+    "id": "158",
+    "district": "Ауэзовский",
+    "name": "Ясли-сад № 49",
+    "address": "мкр. 3, 37б",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.837594,
+     43.238309
+    ]
+   },
+   "properties": {
+    "id": "159",
+    "district": "Ауэзовский",
+    "name": "Ясли-сад № 52",
+    "address": "мкр. Аксай-2, 51",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/384541377"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.864385,
+     43.232266
+    ]
+   },
+   "properties": {
+    "id": "160",
+    "district": "Ауэзовский",
+    "name": "Коррекционный ясли-сад № 54",
+    "address": "мкр. Таугуль, 54",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.849459,
+     43.232291
+    ]
+   },
+   "properties": {
+    "id": "161",
+    "district": "Ауэзовский",
+    "name": "Ясли-сад № 57",
+    "address": "мкр. Аксай-4, 51а",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.826209,
+     43.236579
+    ]
+   },
+   "properties": {
+    "id": "162",
+    "district": "Ауэзовский",
+    "name": "Ясли-сад № 62",
+    "address": "мкр. Аксай-3а, 72",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/225000696"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.83897,
+     43.235722
+    ]
+   },
+   "properties": {
+    "id": "163",
+    "district": "Ауэзовский",
+    "name": "Ясли-сад № 129",
+    "address": "мкр. Аксай-2, 74",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1150118120"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.870756,
+     43.227067
+    ]
+   },
+   "properties": {
+    "id": "164",
+    "district": "Ауэзовский",
+    "name": "Ясли-сад № 29",
+    "address": "мкр. 1, 72",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.864386,
+     43.232227
+    ]
+   },
+   "properties": {
+    "id": "165",
+    "district": "Ауэзовский",
+    "name": "Ясли-сад № 154",
+    "address": "мкр. 5, 37а",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/426366159"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.834592,
+     43.242021
+    ]
+   },
+   "properties": {
+    "id": "166",
+    "district": "Ауэзовский",
+    "name": "Коррекционный ясли-сад № 111",
+    "address": "мкр. Аксай-1, 10а",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1149017323"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.864842,
+     43.219807
+    ]
+   },
+   "properties": {
+    "id": "167",
+    "district": "Ауэзовский",
+    "name": "Ясли-сад № 23",
+    "address": "мкр. 12, 4А",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/260234233"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.862618,
+     43.230208
+    ]
+   },
+   "properties": {
+    "id": "168",
+    "district": "Ауэзовский",
+    "name": "Гимназия № 27",
+    "address": "мкр. 5, 8б",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/313840893"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.874903,
+     43.209289
+    ]
+   },
+   "properties": {
+    "id": "169",
+    "district": "Ауэзовский",
+    "name": "Ясли-сад № 53",
+    "address": "ул. Токтабаева, 25а",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/378466834"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.836369,
+     43.22018
+    ]
+   },
+   "properties": {
+    "id": "170",
+    "district": "Ауэзовский",
+    "name": "Общеобразовательная школа № 155",
+    "address": "ул. Садвакасова, 29",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1156505371"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.840148,
+     43.20181
+    ]
+   },
+   "properties": {
+    "id": "171",
+    "district": "Ауэзовский",
+    "name": "Общеобразовательная школа № 158",
+    "address": "ул. Степная, 8",
+    "kind": "school",
+    "method": "street",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.868364,
+     43.227015
+    ]
+   },
+   "properties": {
+    "id": "172",
+    "district": "Ауэзовский",
+    "name": "Школа-лицей № 119",
+    "address": "мкр. 8, 45",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/27082502"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "id": "173",
+    "district": "Ауэзовский",
+    "name": "Специализированный лицей-интернат",
+    "address": "мкр. Аксай-3Б, 27",
+    "kind": "school",
+    "method": "none",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.846381,
+     43.212842
+    ]
+   },
+   "properties": {
+    "id": "174",
+    "district": "Ауэзовский",
+    "name": "Ясли-сад № 190",
+    "address": "мкр. Мамыр-1, 29/16",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1329350301"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.847362,
+     43.213409
+    ]
+   },
+   "properties": {
+    "id": "175",
+    "district": "Ауэзовский",
+    "name": "Школа-гимназия № 139",
+    "address": "ул. Черепанова, 11",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.840594,
+     43.224536
+    ]
+   },
+   "properties": {
+    "id": "176",
+    "district": "Ауэзовский",
+    "name": "Общеобразовательная школа № 141",
+    "address": "мкр. Жетысу-2, 8в",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/490904115"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.870756,
+     43.227067
+    ]
+   },
+   "properties": {
+    "id": "177",
+    "district": "Ауэзовский",
+    "name": "Ясли-сад № 58",
+    "address": "мкр. Таугуль-1, 39",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.848783,
+     43.228589
+    ]
+   },
+   "properties": {
+    "id": "178",
+    "district": "Ауэзовский",
+    "name": "КазНУ имени аль-Фараби (корпус)",
+    "address": "мкр. 1, 36",
+    "kind": "university",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.860896,
+     43.207272
+    ]
+   },
+   "properties": {
+    "id": "179",
+    "district": "Ауэзовский",
+    "name": "Алматинский гуманитарно-экономический университет",
+    "address": "ул. Жандосова, 59",
+    "kind": "university",
+    "method": "street",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.871491,
+     43.21507
+    ]
+   },
+   "properties": {
+    "id": "180",
+    "district": "Ауэзовский",
+    "name": "Университет Нархоз",
+    "address": "ул. Жандосова, 55",
+    "kind": "university",
+    "method": "osm",
+    "osm_id": "way/27480946"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.842399,
+     43.210166
+    ]
+   },
+   "properties": {
+    "id": "181",
+    "district": "Ауэзовский",
+    "name": "Казахский университет путей сообщения",
+    "address": "мкр. Мамыр-1, 21/1",
+    "kind": "university",
+    "method": "street",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.863287,
+     43.219485
+    ]
+   },
+   "properties": {
+    "id": "182",
+    "district": "Ауэзовский",
+    "name": "Международный казахско-китайский языковой колледж",
+    "address": "мкр. 5, 45А",
+    "kind": "college",
+    "method": "street",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.854781,
+     43.236773
+    ]
+   },
+   "properties": {
+    "id": "183",
+    "district": "Ауэзовский",
+    "name": "Алматинский колледж сервисного обслуживания",
+    "address": "ул. Кабдолова, 12",
+    "kind": "college",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.860896,
+     43.207272
+    ]
+   },
+   "properties": {
+    "id": "184",
+    "district": "Ауэзовский",
+    "name": "Алматинский многопрофильный колледж",
+    "address": "ул. Жандосова, 61",
+    "kind": "college",
+    "method": "street",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.924181,
+     43.238374
+    ]
+   },
+   "properties": {
+    "id": "185",
+    "district": "Бостандыкский",
+    "name": "Центральный стадион",
+    "address": "пр. Абая, 48",
+    "kind": "venue",
+    "method": "osm",
+    "osm_id": "way/1456509345"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.930347,
+     43.235536
+    ]
+   },
+   "properties": {
+    "id": "186",
+    "district": "Бостандыкский",
+    "name": "Алматинский университет энергетики и связи им. Г. Даукеева",
+    "address": "ул. Байтурсынова, 126/1",
+    "kind": "university",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.874352,
+     43.204833
+    ]
+   },
+   "properties": {
+    "id": "187",
+    "district": "Бостандыкский",
+    "name": "Казахская головная архитектурно-строительная академия",
+    "address": "ул. Рыскулбекова, 28",
+    "kind": "university",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.880114,
+     43.235092
+    ]
+   },
+   "properties": {
+    "id": "188",
+    "district": "Бостандыкский",
+    "name": "Гимназия № 140",
+    "address": "ул. Туркебаева, 233",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/522545767"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.911738,
+     43.239145
+    ]
+   },
+   "properties": {
+    "id": "189",
+    "district": "Бостандыкский",
+    "name": "Общеобразовательная школа № 105",
+    "address": "пр. Абая, 54",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/101148557"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.89443,
+     43.234056
+    ]
+   },
+   "properties": {
+    "id": "190",
+    "district": "Бостандыкский",
+    "name": "Школа-гимназия № 94",
+    "address": "пр. Гагарина, 135А",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.883194,
+     43.20056
+    ]
+   },
+   "properties": {
+    "id": "191",
+    "district": "Бостандыкский",
+    "name": "Общеобразовательная школа № 93",
+    "address": "ул. Айманова, 193А",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.907817,
+     43.228892
+    ]
+   },
+   "properties": {
+    "id": "192",
+    "district": "Бостандыкский",
+    "name": "Общеобразовательная школа № 69",
+    "address": "ул. Габдуллина, 67",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "relation/18296897"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.924264,
+     43.231845
+    ]
+   },
+   "properties": {
+    "id": "193",
+    "district": "Бостандыкский",
+    "name": "Гимназия № 138 им. М. Базарбаева",
+    "address": "мкр. Коктем-1, 26А",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149373470"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.946804,
+     43.232069
+    ]
+   },
+   "properties": {
+    "id": "194",
+    "district": "Бостандыкский",
+    "name": "Специализированный лицей № 92",
+    "address": "ул. Панфилова, 205",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/997923399"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.919617,
+     43.232731
+    ]
+   },
+   "properties": {
+    "id": "195",
+    "district": "Бостандыкский",
+    "name": "Общеобразовательная школа № 51",
+    "address": "мкр. Коктем-3, 23",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1326348754"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.917424,
+     43.231194
+    ]
+   },
+   "properties": {
+    "id": "196",
+    "district": "Бостандыкский",
+    "name": "Республиканская физико-математическая школа",
+    "address": "бульвар Бухар Жырау, 36",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/51348126"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.931332,
+     43.231562
+    ]
+   },
+   "properties": {
+    "id": "197",
+    "district": "Бостандыкский",
+    "name": "Гимназия № 21",
+    "address": "ул. Маркова, 28Б",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149373154"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.939071,
+     43.238615
+    ]
+   },
+   "properties": {
+    "id": "198",
+    "district": "Бостандыкский",
+    "name": "Школа-гимназия № 23",
+    "address": "ул. Сатпаева, 3А",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/238341840"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.883207,
+     43.200561
+    ]
+   },
+   "properties": {
+    "id": "199",
+    "district": "Бостандыкский",
+    "name": "Школа-гимназия № 60",
+    "address": "мкр. Орбита-1, 41",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/155751402"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.883194,
+     43.20056
+    ]
+   },
+   "properties": {
+    "id": "200",
+    "district": "Бостандыкский",
+    "name": "Общеобразовательная школа № 70",
+    "address": "мкр. Казахфильм, 15А",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.89093,
+     43.205848
+    ]
+   },
+   "properties": {
+    "id": "201",
+    "district": "Бостандыкский",
+    "name": "Специальная (коррекционная) школа-интернат № 1 для детей с нарушением слуха",
+    "address": "ул. Торайгырова, 1",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.880565,
+     43.197643
+    ]
+   },
+   "properties": {
+    "id": "202",
+    "district": "Бостандыкский",
+    "name": "Общеобразовательная школа-интернат № 10",
+    "address": "ул. А. Кекилбайулы, 93",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.925731,
+     43.18839
+    ]
+   },
+   "properties": {
+    "id": "203",
+    "district": "Бостандыкский",
+    "name": "Общеобразовательная школа № 183",
+    "address": "ул. Жангир хана, 73",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149555756"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.899045,
+     43.187867
+    ]
+   },
+   "properties": {
+    "id": "204",
+    "district": "Бостандыкский",
+    "name": "Средняя школа № 189",
+    "address": "ул. Тауасарулы, 27",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/253784600"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.915754,
+     43.231083
+    ]
+   },
+   "properties": {
+    "id": "205",
+    "district": "Бостандыкский",
+    "name": "Школа-гимназия № 81",
+    "address": "бульвар Бухар Жырау, 38",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "node/13328362266"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.897942,
+     43.201856
+    ]
+   },
+   "properties": {
+    "id": "206",
+    "district": "Бостандыкский",
+    "name": "Школа-лицей № 146",
+    "address": "пр. Гагарина, 311",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/666869217"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.901993,
+     43.203041
+    ]
+   },
+   "properties": {
+    "id": "207",
+    "district": "Бостандыкский",
+    "name": "Общеобразовательная школа № 125",
+    "address": "мкр. Алмагуль, 42",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1352157939"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.886394,
+     43.235251
+    ]
+   },
+   "properties": {
+    "id": "208",
+    "district": "Бостандыкский",
+    "name": "Общеобразовательная школа № 65",
+    "address": "ул. Сатпаева, 101",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/98572425"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.888842,
+     43.217092
+    ]
+   },
+   "properties": {
+    "id": "209",
+    "district": "Бостандыкский",
+    "name": "Общеобразовательная школа № 63",
+    "address": "ул. А. Кекилбайулы, 88",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/379751927"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.895504,
+     43.204344
+    ]
+   },
+   "properties": {
+    "id": "210",
+    "district": "Бостандыкский",
+    "name": "Казахстанско-Российская гимназия № 38",
+    "address": "ул. Радостовца, 367",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/377848317"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.884243,
+     43.197544
+    ]
+   },
+   "properties": {
+    "id": "211",
+    "district": "Бостандыкский",
+    "name": "Школа-гимназия № 68",
+    "address": "мкр. Орбита-2, 25",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/174262396"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.877919,
+     43.199319
+    ]
+   },
+   "properties": {
+    "id": "212",
+    "district": "Бостандыкский",
+    "name": "Общеобразовательная школа № 145",
+    "address": "мкр. Орбита-3, 5г",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/316684557"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.869343,
+     43.176124
+    ]
+   },
+   "properties": {
+    "id": "213",
+    "district": "Бостандыкский",
+    "name": "Общеобразовательная школа № 191",
+    "address": "ул. Алмарек, 41",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/378473655"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.919212,
+     43.222813
+    ]
+   },
+   "properties": {
+    "id": "214",
+    "district": "Бостандыкский",
+    "name": "КазНУ имени аль-Фараби",
+    "address": "пр. Аль-Фараби, 71",
+    "kind": "university",
+    "method": "osm",
+    "osm_id": "way/51348140"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.901639,
+     43.157563
+    ]
+   },
+   "properties": {
+    "id": "215",
+    "district": "Бостандыкский",
+    "name": "Общеобразовательная школа № 190",
+    "address": "мкр. Нурлытау, ул. Нуртазина, 49",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/253921181"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.880565,
+     43.197643
+    ]
+   },
+   "properties": {
+    "id": "216",
+    "district": "Бостандыкский",
+    "name": "Общеобразовательная школа № 10",
+    "address": "бульвар Бухар Жырау, 50Б",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.879792,
+     43.206239
+    ]
+   },
+   "properties": {
+    "id": "217",
+    "district": "Бостандыкский",
+    "name": "Общеобразовательная школа № 37",
+    "address": "ул. Рыскулбекова, 20",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.908493,
+     43.199246
+    ]
+   },
+   "properties": {
+    "id": "218",
+    "district": "Бостандыкский",
+    "name": "Общеобразовательная школа № 88",
+    "address": "мкр. Казахфильм, 34",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1352157940"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.893219,
+     43.221277
+    ]
+   },
+   "properties": {
+    "id": "219",
+    "district": "Бостандыкский",
+    "name": "Школа-гимназия № 73",
+    "address": "ул. Басенова, 14",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/250261018"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.887974,
+     43.201172
+    ]
+   },
+   "properties": {
+    "id": "220",
+    "district": "Бостандыкский",
+    "name": "Специальный (коррекционный) ясли-сад № 2",
+    "address": "ул. Навои, 308",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.944249,
+     43.240412
+    ]
+   },
+   "properties": {
+    "id": "221",
+    "district": "Бостандыкский",
+    "name": "Ясли-сад № 40",
+    "address": "ул. Байсеитова, 45А",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/236481205"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.914876,
+     43.227599
+    ]
+   },
+   "properties": {
+    "id": "222",
+    "district": "Бостандыкский",
+    "name": "Ясли-сад № 69",
+    "address": "ул. Байзакова, 313",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1149389199"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.89167,
+     43.236064
+    ]
+   },
+   "properties": {
+    "id": "223",
+    "district": "Бостандыкский",
+    "name": "Ясли-сад № 72",
+    "address": "ул. Радостовца, 141",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/246316336"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.896767,
+     43.21739
+    ]
+   },
+   "properties": {
+    "id": "224",
+    "district": "Бостандыкский",
+    "name": "Ясли-сад № 75",
+    "address": "пр. Гагарина, 183",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.916245,
+     43.22915
+    ]
+   },
+   "properties": {
+    "id": "225",
+    "district": "Бостандыкский",
+    "name": "Ясли-сад № 77",
+    "address": "ул. Байзакова, 310",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1148843450"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.902173,
+     43.229517
+    ]
+   },
+   "properties": {
+    "id": "226",
+    "district": "Бостандыкский",
+    "name": "Ясли-сад № 79",
+    "address": "ул. Клочкова, 165",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1148843443"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.883441,
+     43.201599
+    ]
+   },
+   "properties": {
+    "id": "227",
+    "district": "Бостандыкский",
+    "name": "Ясли-сад № 80",
+    "address": "мкр. Орбита-1, 39",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/51917867"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.899991,
+     43.206864
+    ]
+   },
+   "properties": {
+    "id": "228",
+    "district": "Бостандыкский",
+    "name": "Ясли-сад № 82",
+    "address": "пр. Гагарина, 278/1",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.903988,
+     43.191895
+    ]
+   },
+   "properties": {
+    "id": "229",
+    "district": "Бостандыкский",
+    "name": "Ясли-сад № 83",
+    "address": "мкр. Казахфильм, 9",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/60046746"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.875899,
+     43.200135
+    ]
+   },
+   "properties": {
+    "id": "230",
+    "district": "Бостандыкский",
+    "name": "Ясли-сад № 85",
+    "address": "мкр. Орбита-3, 15",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.900249,
+     43.215716
+    ]
+   },
+   "properties": {
+    "id": "231",
+    "district": "Бостандыкский",
+    "name": "Ясли-сад № 87",
+    "address": "ул. Си Синхая, 14",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1570612184"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.87743,
+     43.196447
+    ]
+   },
+   "properties": {
+    "id": "232",
+    "district": "Бостандыкский",
+    "name": "Ясли-сад № 89",
+    "address": "мкр. Орбита-4, 25Б",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/174251882"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.884487,
+     43.235537
+    ]
+   },
+   "properties": {
+    "id": "233",
+    "district": "Бостандыкский",
+    "name": "Ясли-сад № 90",
+    "address": "ул. Мынбаева, 106",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/246319877"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.901298,
+     43.21321
+    ]
+   },
+   "properties": {
+    "id": "234",
+    "district": "Бостандыкский",
+    "name": "Ясли-сад № 91",
+    "address": "ул. Жарокова, 279",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/436996836"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.901863,
+     43.204311
+    ]
+   },
+   "properties": {
+    "id": "235",
+    "district": "Бостандыкский",
+    "name": "Ясли-сад № 92",
+    "address": "мкр. Алмагуль, 41",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.905856,
+     43.203416
+    ]
+   },
+   "properties": {
+    "id": "236",
+    "district": "Бостандыкский",
+    "name": "Ясли-сад № 99",
+    "address": "ул. Жарокова, 294",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.905905,
+     43.209252
+    ]
+   },
+   "properties": {
+    "id": "237",
+    "district": "Бостандыкский",
+    "name": "Специальная (коррекционная) школа-интернат № 2",
+    "address": "ул. Ходжанова, 40",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.935734,
+     43.231087
+    ]
+   },
+   "properties": {
+    "id": "238",
+    "district": "Бостандыкский",
+    "name": "Специальный (коррекционный) ясли-сад № 7",
+    "address": "ул. Байтурсынова, 150",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.89016,
+     43.203802
+    ]
+   },
+   "properties": {
+    "id": "239",
+    "district": "Бостандыкский",
+    "name": "Специальный (коррекционный) ясли-сад № 9",
+    "address": "ул. А. Кекилбайулы, 91",
+    "kind": "kindergarten",
+    "method": "street",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.919107,
+     43.227342
+    ]
+   },
+   "properties": {
+    "id": "240",
+    "district": "Бостандыкский",
+    "name": "Республиканский колледж спорта",
+    "address": "ул. Тимирязева, 41",
+    "kind": "college",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.88187,
+     43.229311
+    ]
+   },
+   "properties": {
+    "id": "241",
+    "district": "Бостандыкский",
+    "name": "Алматинский электро-механический колледж",
+    "address": "ул. Туркебаева, 257",
+    "kind": "college",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.90045,
+     43.224818
+    ]
+   },
+   "properties": {
+    "id": "242",
+    "district": "Бостандыкский",
+    "name": "Алматинский колледж строительства и народных промыслов",
+    "address": "ул. Тимирязева, 50",
+    "kind": "college",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.895495,
+     43.204334
+    ]
+   },
+   "properties": {
+    "id": "243",
+    "district": "Бостандыкский",
+    "name": "Специализированная школа-гимназия № 199",
+    "address": "ул. Кекилбайулы, 89",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.88185,
+     43.231857
+    ]
+   },
+   "properties": {
+    "id": "244",
+    "district": "Бостандыкский",
+    "name": "ТРК АДК",
+    "address": "ул. Сатпаева, 90",
+    "kind": "venue",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.876103,
+     43.198189
+    ]
+   },
+   "properties": {
+    "id": "245",
+    "district": "Бостандыкский",
+    "name": "Общеобразовательная школа № 40",
+    "address": "мкр. Орбита-3, 55А",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/174307641"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.876083,
+     43.199081
+    ]
+   },
+   "properties": {
+    "id": "246",
+    "district": "Бостандыкский",
+    "name": "Общеобразовательная школа № 45",
+    "address": "мкр. Орбита-3, 55",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/377721268"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.917806,
+     43.212333
+    ]
+   },
+   "properties": {
+    "id": "247",
+    "district": "Бостандыкский",
+    "name": "Египетский университет исламской культуры",
+    "address": "пр. Аль-Фараби, 73",
+    "kind": "university",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.895495,
+     43.204334
+    ]
+   },
+   "properties": {
+    "id": "248",
+    "district": "Бостандыкский",
+    "name": "Специализированный лицей № 165",
+    "address": "пр. Гагарина, 193",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.888558,
+     43.23001
+    ]
+   },
+   "properties": {
+    "id": "249",
+    "district": "Бостандыкский",
+    "name": "Ясли-сад № 191",
+    "address": "ул. Егизбаева, 7/11",
+    "kind": "kindergarten",
+    "method": "street",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.893988,
+     43.235462
+    ]
+   },
+   "properties": {
+    "id": "250",
+    "district": "Бостандыкский",
+    "name": "Школа-гимназия № 22",
+    "address": "ул. Сатпаева, 69",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149398884"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.944683,
+     43.238202
+    ]
+   },
+   "properties": {
+    "id": "251",
+    "district": "Бостандыкский",
+    "name": "Ясли-сад № 140",
+    "address": "ул. Сатпаева, 101/1",
+    "kind": "kindergarten",
+    "method": "street",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.886842,
+     43.232753
+    ]
+   },
+   "properties": {
+    "id": "252",
+    "district": "Бостандыкский",
+    "name": "Детский сад № 155",
+    "address": "ул. Сатпаева, 80А",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/98682847"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.940887,
+     43.284291
+    ]
+   },
+   "properties": {
+    "id": "253",
+    "district": "Жетысуский",
+    "name": "Общеобразовательная школа № 57",
+    "address": "ул. Ботаническая, 2",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149029871"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.899992,
+     43.304609
+    ]
+   },
+   "properties": {
+    "id": "254",
+    "district": "Жетысуский",
+    "name": "Общеобразовательная школа № 87",
+    "address": "мкр. Кокмайса, 43а",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/343672028"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.910991,
+     43.317344
+    ]
+   },
+   "properties": {
+    "id": "255",
+    "district": "Жетысуский",
+    "name": "Общеобразовательная школа № 137",
+    "address": "мкр. Айнабулак-2, 65а",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149354746"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.9191,
+     43.326801
+    ]
+   },
+   "properties": {
+    "id": "256",
+    "district": "Жетысуский",
+    "name": "Общеобразовательная школа № 129",
+    "address": "мкр. Айнабулак-3, 165",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149354739"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.897999,
+     43.266712
+    ]
+   },
+   "properties": {
+    "id": "257",
+    "district": "Жетысуский",
+    "name": "Общеобразовательная школа № 66",
+    "address": "ул. Казакова, 6",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149164398"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.893866,
+     43.267108
+    ]
+   },
+   "properties": {
+    "id": "258",
+    "district": "Жетысуский",
+    "name": "Общеобразовательная школа № 109",
+    "address": "ул. Гончарова, 23",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149164403"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.931862,
+     43.289743
+    ]
+   },
+   "properties": {
+    "id": "259",
+    "district": "Жетысуский",
+    "name": "Общеобразовательная школа № 108",
+    "address": "ул. Акпаева, 59",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149143279"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.928621,
+     43.270999
+    ]
+   },
+   "properties": {
+    "id": "260",
+    "district": "Жетысуский",
+    "name": "Общеобразовательная школа № 3",
+    "address": "ул. Вольная, 6а",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.935494,
+     43.356372
+    ]
+   },
+   "properties": {
+    "id": "261",
+    "district": "Жетысуский",
+    "name": "Общеобразовательная школа № 80",
+    "address": "ул. Жайсан, 22",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/259684700"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.929694,
+     43.321515
+    ]
+   },
+   "properties": {
+    "id": "262",
+    "district": "Жетысуский",
+    "name": "Школа-гимназия № 101",
+    "address": "ул. Жансугурова, 352",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1150135790"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.918449,
+     43.304358
+    ]
+   },
+   "properties": {
+    "id": "263",
+    "district": "Жетысуский",
+    "name": "Алматинский автомеханический колледж",
+    "address": "ул. Казыбаева, 270",
+    "kind": "college",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.950227,
+     43.271666
+    ]
+   },
+   "properties": {
+    "id": "264",
+    "district": "Жетысуский",
+    "name": "Общеобразовательная школа № 2",
+    "address": "ул. Шерхан Муртаза, 71",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.922515,
+     43.308588
+    ]
+   },
+   "properties": {
+    "id": "265",
+    "district": "Жетысуский",
+    "name": "Школа-гимназия № 148",
+    "address": "мкр. Кулагер, 52",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/250500229"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.942019,
+     43.291784
+    ]
+   },
+   "properties": {
+    "id": "266",
+    "district": "Жетысуский",
+    "name": "Общеобразовательная школа № 43",
+    "address": "ул. Шилова, 5",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149348754"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.95258,
+     43.29034
+    ]
+   },
+   "properties": {
+    "id": "267",
+    "district": "Жетысуский",
+    "name": "Общеобразовательная школа № 102",
+    "address": "ул. Потанина, 226/1",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1150121868"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.965871,
+     43.29251
+    ]
+   },
+   "properties": {
+    "id": "268",
+    "district": "Жетысуский",
+    "name": "Школа-гимназия № 103",
+    "address": "ул. Кыдырбекулы, 158",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149029872"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.935033,
+     43.35588
+    ]
+   },
+   "properties": {
+    "id": "269",
+    "district": "Жетысуский",
+    "name": "Школа-гимназия № 110",
+    "address": "мкр. Айнабулак-3, 166а",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.935033,
+     43.35588
+    ]
+   },
+   "properties": {
+    "id": "270",
+    "district": "Жетысуский",
+    "name": "Общеобразовательная школа № 112",
+    "address": "ул. Ратушного, 131",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.912518,
+     43.319355
+    ]
+   },
+   "properties": {
+    "id": "271",
+    "district": "Жетысуский",
+    "name": "Школа-гимназия № 118",
+    "address": "мкр. Айнабулак-2, 65",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/27484456"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.954606,
+     43.274093
+    ]
+   },
+   "properties": {
+    "id": "272",
+    "district": "Жетысуский",
+    "name": "Школа-лицей № 143",
+    "address": "ул. Колпаковского, 26",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1150121860"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.922224,
+     43.357498
+    ]
+   },
+   "properties": {
+    "id": "273",
+    "district": "Жетысуский",
+    "name": "Общеобразовательная школа № 177",
+    "address": "мкр. Кокжиек, 63",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1020931507"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.942988,
+     43.3729
+    ]
+   },
+   "properties": {
+    "id": "274",
+    "district": "Жетысуский",
+    "name": "Общеобразовательная школа № 193",
+    "address": "ул. Жар-жар, 54",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149370640"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.921192,
+     43.303776
+    ]
+   },
+   "properties": {
+    "id": "275",
+    "district": "Жетысуский",
+    "name": "Ясли-сад № 162",
+    "address": "мкр. Кулагер, 25а",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.921715,
+     43.308987
+    ]
+   },
+   "properties": {
+    "id": "276",
+    "district": "Жетысуский",
+    "name": "Ясли-сад № 176",
+    "address": "мкр. Кулагер, 52а",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/250500238"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.912932,
+     43.317386
+    ]
+   },
+   "properties": {
+    "id": "277",
+    "district": "Жетысуский",
+    "name": "Ясли-сад № 98",
+    "address": "мкр. Айнабулак-2, 63",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.91088,
+     43.315584
+    ]
+   },
+   "properties": {
+    "id": "278",
+    "district": "Жетысуский",
+    "name": "Ясли-сад № 101",
+    "address": "мкр. Айнабулак-2, 44",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.920103,
+     43.324606
+    ]
+   },
+   "properties": {
+    "id": "279",
+    "district": "Жетысуский",
+    "name": "Ясли-сад № 102",
+    "address": "мкр. Айнабулак-3, 104",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/51981733"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.934572,
+     43.357645
+    ]
+   },
+   "properties": {
+    "id": "280",
+    "district": "Жетысуский",
+    "name": "Детский сад № 128",
+    "address": "ул. Венеры, 26",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/259684701"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.895155,
+     43.267122
+    ]
+   },
+   "properties": {
+    "id": "281",
+    "district": "Жетысуский",
+    "name": "Ясли-сад № 163",
+    "address": "ул. Казакова, 13а",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1149164402"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.902278,
+     43.310954
+    ]
+   },
+   "properties": {
+    "id": "282",
+    "district": "Жетысуский",
+    "name": "Детский сад № 170",
+    "address": "мкр. Кокмайса, 22б",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.913114,
+     43.324554
+    ]
+   },
+   "properties": {
+    "id": "283",
+    "district": "Жетысуский",
+    "name": "Ясли-сад № 104",
+    "address": "мкр. Айнабулак-4, 186",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/27484497"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.967796,
+     43.192279
+    ]
+   },
+   "properties": {
+    "id": "284",
+    "district": "Медеуский",
+    "name": "Общеобразовательная школа № 47",
+    "address": "ул. Олимпийская, 1",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "relation/19626764"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.951083,
+     43.2418
+    ]
+   },
+   "properties": {
+    "id": "285",
+    "district": "Медеуский",
+    "name": "Казахский национальный аграрный исследовательский университет",
+    "address": "пр. Абая, 8",
+    "kind": "university",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.959172,
+     43.237659
+    ]
+   },
+   "properties": {
+    "id": "286",
+    "district": "Медеуский",
+    "name": "Дворец школьников",
+    "address": "пр. Достык, 124",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.945743,
+     43.266875
+    ]
+   },
+   "properties": {
+    "id": "287",
+    "district": "Медеуский",
+    "name": "Лицей № 161",
+    "address": "пр. Назарбаева, 40",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1346537749"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "id": "288",
+    "district": "Медеуский",
+    "name": "Общеобразовательная школа № 7",
+    "address": "ул. Жетбаева, 15",
+    "kind": "school",
+    "method": "none",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.956711,
+     43.231256
+    ]
+   },
+   "properties": {
+    "id": "289",
+    "district": "Медеуский",
+    "name": "Школа-лицей № 131",
+    "address": "мкр. Самал-2, 22",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1464914949"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.982055,
+     43.272364
+    ]
+   },
+   "properties": {
+    "id": "290",
+    "district": "Медеуский",
+    "name": "Общеобразовательная школа № 64",
+    "address": "ул. Оренбургская, 17",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149035223"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.950839,
+     43.270162
+    ]
+   },
+   "properties": {
+    "id": "291",
+    "district": "Медеуский",
+    "name": "Общеобразовательная школа № 52",
+    "address": "ул. Пушкина, 1",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "relation/18227196"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.955329,
+     43.248125
+    ]
+   },
+   "properties": {
+    "id": "292",
+    "district": "Медеуский",
+    "name": "Гимназия № 35",
+    "address": "пр. Достык, 59",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1457752211"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.959545,
+     43.255336
+    ]
+   },
+   "properties": {
+    "id": "293",
+    "district": "Медеуский",
+    "name": "Школа-гимназия № 30",
+    "address": "пр. Достык, 226А",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.953474,
+     43.249626
+    ]
+   },
+   "properties": {
+    "id": "294",
+    "district": "Медеуский",
+    "name": "Гимназия № 159",
+    "address": "ул. Кабанбай батыра, 86",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149167544"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.9494,
+     43.217562
+    ]
+   },
+   "properties": {
+    "id": "295",
+    "district": "Медеуский",
+    "name": "Школа-гимназия № 172",
+    "address": "мкр. Думан, ул. Каркаралы, 15",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.958751,
+     43.26214
+    ]
+   },
+   "properties": {
+    "id": "296",
+    "district": "Медеуский",
+    "name": "Общеобразовательная школа № 19",
+    "address": "ул. Абдуллиных, 11",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1455053083"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.977547,
+     43.288682
+    ]
+   },
+   "properties": {
+    "id": "297",
+    "district": "Медеуский",
+    "name": "Лицей № 28",
+    "address": "пр. Назарбаева, 102",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.987303,
+     43.277096
+    ]
+   },
+   "properties": {
+    "id": "298",
+    "district": "Медеуский",
+    "name": "Школа-лицей № 33",
+    "address": "ул. Толе би, 10",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.948351,
+     43.247613
+    ]
+   },
+   "properties": {
+    "id": "299",
+    "district": "Медеуский",
+    "name": "Гимназия № 56",
+    "address": "пр. Назарбаева, 138",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149061681"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.97745,
+     43.28872
+    ]
+   },
+   "properties": {
+    "id": "300",
+    "district": "Медеуский",
+    "name": "Общеобразовательная школа № 98",
+    "address": "ул. Таттибекова, 89",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149029876"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.951292,
+     43.254227
+    ]
+   },
+   "properties": {
+    "id": "301",
+    "district": "Медеуский",
+    "name": "Гимназия № 12",
+    "address": "ул. Уалиханова, 79",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1466082498"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.985448,
+     43.268573
+    ]
+   },
+   "properties": {
+    "id": "302",
+    "district": "Медеуский",
+    "name": "Школа-гимназия № 53",
+    "address": "ул. Глубокая, 18",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149035220"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.94903,
+     43.217877
+    ]
+   },
+   "properties": {
+    "id": "303",
+    "district": "Медеуский",
+    "name": "Общеобразовательная школа № 77",
+    "address": "ул. Жукова, 140",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/463454323"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.975198,
+     43.282409
+    ]
+   },
+   "properties": {
+    "id": "304",
+    "district": "Медеуский",
+    "name": "Общеобразовательная школа № 100",
+    "address": "ул. Погодина, 41",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149035224"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.972528,
+     43.208472
+    ]
+   },
+   "properties": {
+    "id": "305",
+    "district": "Медеуский",
+    "name": "Школа-лицей № 48",
+    "address": "пр. Достык, 310Б",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.987303,
+     43.277096
+    ]
+   },
+   "properties": {
+    "id": "306",
+    "district": "Медеуский",
+    "name": "Общеобразовательная школа № 99",
+    "address": "ул. Коныра, 53",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149035219"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.964614,
+     43.268563
+    ]
+   },
+   "properties": {
+    "id": "307",
+    "district": "Медеуский",
+    "name": "Гимназия № 4 им. А.С. Пушкина",
+    "address": "ул. Янушкевича, 58",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.953889,
+     43.220574
+    ]
+   },
+   "properties": {
+    "id": "308",
+    "district": "Медеуский",
+    "name": "Школа-лицей № 163",
+    "address": "пр. Назарбаева, 289",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149061685"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.967248,
+     43.254092
+    ]
+   },
+   "properties": {
+    "id": "309",
+    "district": "Медеуский",
+    "name": "Общеобразовательная школа № 29",
+    "address": "ул. Богенбай батыра, 42",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1545845365"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.9494,
+     43.217562
+    ]
+   },
+   "properties": {
+    "id": "310",
+    "district": "Медеуский",
+    "name": "Средняя школа № 194",
+    "address": "мкр. Колсай, ул. Султангазина, 7а",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.9494,
+     43.217562
+    ]
+   },
+   "properties": {
+    "id": "311",
+    "district": "Медеуский",
+    "name": "Средняя школа № 197",
+    "address": "ул. Инкардария, 7а",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.983689,
+     43.269034
+    ]
+   },
+   "properties": {
+    "id": "312",
+    "district": "Медеуский",
+    "name": "Специальная (коррекционная) школа-интернат № 6",
+    "address": "ул. Шухова, 84",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149035221"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.951851,
+     43.214491
+    ]
+   },
+   "properties": {
+    "id": "313",
+    "district": "Медеуский",
+    "name": "Назарбаев Интеллектуальная школа",
+    "address": "ул. Жамакаева, 145",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "id": "314",
+    "district": "Медеуский",
+    "name": "Ясли-сад № 5",
+    "address": "ул. Жетбаева, 30",
+    "kind": "kindergarten",
+    "method": "none",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.948295,
+     43.261282
+    ]
+   },
+   "properties": {
+    "id": "315",
+    "district": "Медеуский",
+    "name": "Ясли-сад № 96",
+    "address": "ул. Тулебаева, 62",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/263547421"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.96214,
+     43.252908
+    ]
+   },
+   "properties": {
+    "id": "316",
+    "district": "Медеуский",
+    "name": "Ясли-сад № 109",
+    "address": "ул. Кармысова, 34",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.960717,
+     43.222939
+    ]
+   },
+   "properties": {
+    "id": "317",
+    "district": "Медеуский",
+    "name": "Ясли-сад № 110",
+    "address": "ул. Байжанова, 107/4",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1463876463"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.956459,
+     43.229956
+    ]
+   },
+   "properties": {
+    "id": "318",
+    "district": "Медеуский",
+    "name": "Ясли-сад № 115",
+    "address": "мкр. Самал-2, 22/1",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/766163612"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.953552,
+     43.221223
+    ]
+   },
+   "properties": {
+    "id": "319",
+    "district": "Медеуский",
+    "name": "Специальный (коррекционный) сад № 124",
+    "address": "пр. Назарбаева, 289а",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/541916508"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.96214,
+     43.252908
+    ]
+   },
+   "properties": {
+    "id": "320",
+    "district": "Медеуский",
+    "name": "Детский сад № 125",
+    "address": "ул. Армянская, 5А",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.959816,
+     43.252901
+    ]
+   },
+   "properties": {
+    "id": "321",
+    "district": "Медеуский",
+    "name": "Ясли-сад № 156",
+    "address": "ул. Калдаякова, 72",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1149339441"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.96214,
+     43.252908
+    ]
+   },
+   "properties": {
+    "id": "322",
+    "district": "Медеуский",
+    "name": "Ясли-сад № 157",
+    "address": "ул. Ибрагимова, 10А",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.001899,
+     43.284243
+    ]
+   },
+   "properties": {
+    "id": "323",
+    "district": "Медеуский",
+    "name": "Детский сад № 166",
+    "address": "мкр. Думан, ул. Каркаралы, 15а",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1149035218"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.964035,
+     43.258543
+    ]
+   },
+   "properties": {
+    "id": "324",
+    "district": "Медеуский",
+    "name": "Ясли-сад № 106",
+    "address": "ул. Барибаева, 46",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/388267265"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.96214,
+     43.252908
+    ]
+   },
+   "properties": {
+    "id": "325",
+    "district": "Медеуский",
+    "name": "Ясли-сад № 126",
+    "address": "ул. Янушкевича, 57",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.984581,
+     43.249835
+    ]
+   },
+   "properties": {
+    "id": "326",
+    "district": "Медеуский",
+    "name": "Частная инновационная школа «High Tech Academy»",
+    "address": "ул. Нурмагамбетова, 150",
+    "kind": "school",
+    "method": "street",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.990469,
+     43.287575
+    ]
+   },
+   "properties": {
+    "id": "327",
+    "district": "Медеуский",
+    "name": "Многофункциональный комплекс «Халык Арена»",
+    "address": "Кульджинский тракт, 2",
+    "kind": "venue",
+    "method": "osm",
+    "osm_id": "way/209199863"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.952618,
+     43.226615
+    ]
+   },
+   "properties": {
+    "id": "328",
+    "district": "Медеуский",
+    "name": "Частная школа имени Ш. Уалиханова",
+    "address": "мкр. Самал-3, 37/1",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.802048,
+     43.218988
+    ]
+   },
+   "properties": {
+    "id": "329",
+    "district": "Наурызбайский",
+    "name": "Общеобразовательная школа № 157",
+    "address": "мкр. Калкаман, ул. Кыдырбекова, 32",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/277597747"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.802002,
+     43.19155
+    ]
+   },
+   "properties": {
+    "id": "330",
+    "district": "Наурызбайский",
+    "name": "Средняя школа № 186 им. С. Копбаева",
+    "address": "ул. Байсултанова, 15/7",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149158412"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.829314,
+     43.186817
+    ]
+   },
+   "properties": {
+    "id": "331",
+    "district": "Наурызбайский",
+    "name": "Общеобразовательная школа № 187",
+    "address": "мкр. Таусамалы, ул. Жандосова, 2",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149587511"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.849797,
+     43.17365
+    ]
+   },
+   "properties": {
+    "id": "332",
+    "district": "Наурызбайский",
+    "name": "Общеобразовательная школа № 192",
+    "address": "мкр. Карагайлы, ул. Надырова, 50",
+    "kind": "school",
+    "method": "street",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.825288,
+     43.203992
+    ]
+   },
+   "properties": {
+    "id": "333",
+    "district": "Наурызбайский",
+    "name": "Школа-гимназия № 176",
+    "address": "мкр. Калкаман-2, ул. Кыдырова, 47",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/852604547"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.828216,
+     43.186231
+    ]
+   },
+   "properties": {
+    "id": "334",
+    "district": "Наурызбайский",
+    "name": "Школа-гимназия № 188",
+    "address": "мкр. Таусамалы, ул. Жандосова, 4",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149587510"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "id": "335",
+    "district": "Наурызбайский",
+    "name": "Назарбаев Интеллектуальная школа",
+    "address": "мкр. Калкаман-2, ул. Елибаева, 2",
+    "kind": "school",
+    "method": "none",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "id": "336",
+    "district": "Наурызбайский",
+    "name": "Санаторная школа-интернат № 15",
+    "address": "мкр. Шугыла, ул. Енбек, 92",
+    "kind": "school",
+    "method": "none",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.869315,
+     43.170523
+    ]
+   },
+   "properties": {
+    "id": "337",
+    "district": "Наурызбайский",
+    "name": "Частная школа «Zaman»",
+    "address": "ул. Кенесары хана, 56/1",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.791832,
+     43.215192
+    ]
+   },
+   "properties": {
+    "id": "338",
+    "district": "Наурызбайский",
+    "name": "Школа-гимназия № 174",
+    "address": "мкр. Шугыла, 340б",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1546574552"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.790114,
+     43.198849
+    ]
+   },
+   "properties": {
+    "id": "339",
+    "district": "Наурызбайский",
+    "name": "Школа-гимназия № 200",
+    "address": "мкр. Шугыла, 345/3",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "node/9366592861"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.819896,
+     43.207395
+    ]
+   },
+   "properties": {
+    "id": "340",
+    "district": "Наурызбайский",
+    "name": "Школа-гимназия № 206",
+    "address": "ул. Талжанова, 1б",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1133398225"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.829395,
+     43.211753
+    ]
+   },
+   "properties": {
+    "id": "341",
+    "district": "Наурызбайский",
+    "name": "Школа-гимназия № 208",
+    "address": "ул. Илтипат, 60",
+    "kind": "school",
+    "method": "street",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "id": "342",
+    "district": "Наурызбайский",
+    "name": "Ясли-сад № 172",
+    "address": "мкр. Калкаман, ул. Смайлова, 192",
+    "kind": "kindergarten",
+    "method": "none",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.786017,
+     43.211267
+    ]
+   },
+   "properties": {
+    "id": "343",
+    "district": "Наурызбайский",
+    "name": "Ясли-сад № 184",
+    "address": "мкр. Шугыла, 340/1",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.828823,
+     43.187511
+    ]
+   },
+   "properties": {
+    "id": "344",
+    "district": "Наурызбайский",
+    "name": "Ясли-сад № 193",
+    "address": "ул. Жандосова, 2В",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "id": "345",
+    "district": "Наурызбайский",
+    "name": "Ясли-сад № 194",
+    "address": "ул. Туманбай Молдагалиева, 61",
+    "kind": "kindergarten",
+    "method": "none",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "id": "346",
+    "district": "Наурызбайский",
+    "name": "Новая школа по ул. Алтын Орда",
+    "address": "ЖК Алма Сити-5, возле дома 6/13",
+    "kind": "school",
+    "method": "none",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.975634,
+     43.330668
+    ]
+   },
+   "properties": {
+    "id": "347",
+    "district": "Турксибский",
+    "name": "Общеобразовательная школа № 11",
+    "address": "ул. Волгоградская, 22",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.984686,
+     43.311972
+    ]
+   },
+   "properties": {
+    "id": "348",
+    "district": "Турксибский",
+    "name": "Общеобразовательная школа № 17",
+    "address": "ул. Гете, 177",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.95014,
+     43.322073
+    ]
+   },
+   "properties": {
+    "id": "349",
+    "district": "Турксибский",
+    "name": "Общеобразовательная школа № 20",
+    "address": "ул. Герцена, 154",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.95014,
+     43.322073
+    ]
+   },
+   "properties": {
+    "id": "350",
+    "district": "Турксибский",
+    "name": "Общеобразовательная школа № 31",
+    "address": "ул. Гете, 261",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.984686,
+     43.311972
+    ]
+   },
+   "properties": {
+    "id": "351",
+    "district": "Турксибский",
+    "name": "Общеобразовательная школа № 32",
+    "address": "пр. Суюнбая, 505",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.006201,
+     43.344126
+    ]
+   },
+   "properties": {
+    "id": "352",
+    "district": "Турксибский",
+    "name": "Школа-гимназия № 44",
+    "address": "ул. Огарева, 6",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "node/1782466253"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.935066,
+     43.31843
+    ]
+   },
+   "properties": {
+    "id": "353",
+    "district": "Турксибский",
+    "name": "Общеобразовательная школа № 49",
+    "address": "ул. Кассина, 51",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1155405724"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.933409,
+     43.343662
+    ]
+   },
+   "properties": {
+    "id": "354",
+    "district": "Турксибский",
+    "name": "Общеобразовательная школа № 50",
+    "address": "ул. Бурундайская, 50",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1155404934"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.984686,
+     43.311972
+    ]
+   },
+   "properties": {
+    "id": "355",
+    "district": "Турксибский",
+    "name": "Школа-гимназия № 59",
+    "address": "ул. Сауранбаева, 12А",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.948564,
+     43.330216
+    ]
+   },
+   "properties": {
+    "id": "356",
+    "district": "Турксибский",
+    "name": "Общеобразовательная школа № 61",
+    "address": "ул. Толстого, 20",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149353514"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.95014,
+     43.322045
+    ]
+   },
+   "properties": {
+    "id": "357",
+    "district": "Турксибский",
+    "name": "Школа-лицей № 71",
+    "address": "ул. Стахановская, 23",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1150192155"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.945054,
+     43.310268
+    ]
+   },
+   "properties": {
+    "id": "358",
+    "district": "Турксибский",
+    "name": "Общеобразовательная школа № 74",
+    "address": "ул. Акан Серы, 150",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149353505"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.943587,
+     43.336259
+    ]
+   },
+   "properties": {
+    "id": "359",
+    "district": "Турксибский",
+    "name": "Общеобразовательная школа № 76",
+    "address": "ул. Чехова, 1",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149353519"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.990391,
+     43.349713
+    ]
+   },
+   "properties": {
+    "id": "360",
+    "district": "Турксибский",
+    "name": "Школа-гимназия № 78",
+    "address": "мкр. Алтай-2, 57",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1155420145"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.946716,
+     43.335371
+    ]
+   },
+   "properties": {
+    "id": "361",
+    "district": "Турксибский",
+    "name": "Гимназия № 83",
+    "address": "ул. Шолохова, 28",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.956424,
+     43.350412
+    ]
+   },
+   "properties": {
+    "id": "362",
+    "district": "Турксибский",
+    "name": "Общеобразовательная школа № 84",
+    "address": "ул. Нурсая, 56",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1155412543"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.952752,
+     43.35541
+    ]
+   },
+   "properties": {
+    "id": "363",
+    "district": "Турксибский",
+    "name": "Общеобразовательная школа № 85",
+    "address": "ул. Урицкого, 2А",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1155413081"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.989637,
+     43.341274
+    ]
+   },
+   "properties": {
+    "id": "364",
+    "district": "Турксибский",
+    "name": "Общеобразовательная школа № 89",
+    "address": "ул. Поддубного, 155",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1155413803"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.934583,
+     43.300548
+    ]
+   },
+   "properties": {
+    "id": "365",
+    "district": "Турксибский",
+    "name": "Общеобразовательная школа № 106",
+    "address": "ул. Артиллерийская, 30/44",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1155420780"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.938298,
+     43.295894
+    ]
+   },
+   "properties": {
+    "id": "366",
+    "district": "Турксибский",
+    "name": "Лицей № 107",
+    "address": "ул. Александрова, 11",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1149348755"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.987422,
+     43.344275
+    ]
+   },
+   "properties": {
+    "id": "367",
+    "district": "Турксибский",
+    "name": "Общеобразовательная школа № 115",
+    "address": "мкр. Алтай-1, 28",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1155421448"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.99602,
+     43.362054
+    ]
+   },
+   "properties": {
+    "id": "368",
+    "district": "Турксибский",
+    "name": "Общеобразовательная школа № 142",
+    "address": "мкр. Жулдыз-1, 1/20",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1155432354"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.946716,
+     43.335371
+    ]
+   },
+   "properties": {
+    "id": "369",
+    "district": "Турксибский",
+    "name": "Школа-гимназия № 162",
+    "address": "пр. Суюнбая, 207",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.944749,
+     43.334418
+    ]
+   },
+   "properties": {
+    "id": "370",
+    "district": "Турксибский",
+    "name": "Дом творчества № 6",
+    "address": "пр. Сейфуллина, 13",
+    "kind": "other",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.975634,
+     43.330668
+    ]
+   },
+   "properties": {
+    "id": "371",
+    "district": "Турксибский",
+    "name": "Общеобразовательная школа № 195",
+    "address": "ул. Шортанбай Жырау, 72/2",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.97932,
+     43.317984
+    ]
+   },
+   "properties": {
+    "id": "372",
+    "district": "Турксибский",
+    "name": "Общеобразовательная школа № 198",
+    "address": "мкр. Жас Канат, 129",
+    "kind": "school",
+    "method": "osm",
+    "osm_id": "way/1193833593"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.956206,
+     43.302771
+    ]
+   },
+   "properties": {
+    "id": "373",
+    "district": "Турксибский",
+    "name": "Республиканский немецкий драматический театр",
+    "address": "ул. Папанина, 70/1",
+    "kind": "other",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.964957,
+     43.2997
+    ]
+   },
+   "properties": {
+    "id": "374",
+    "district": "Турксибский",
+    "name": "Алматинский казахский гуманитарно-педагогический колледж № 1",
+    "address": "ул. Шемякина, 131",
+    "kind": "college",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.005262,
+     43.355177
+    ]
+   },
+   "properties": {
+    "id": "375",
+    "district": "Турксибский",
+    "name": "Академия гражданской авиации",
+    "address": "ул. Ахметова, 44",
+    "kind": "university",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.975353,
+     43.353987
+    ]
+   },
+   "properties": {
+    "id": "376",
+    "district": "Турксибский",
+    "name": "Общеобразовательная школа № 170",
+    "address": "ул. Магнитная, 31",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.946716,
+     43.335371
+    ]
+   },
+   "properties": {
+    "id": "377",
+    "district": "Турксибский",
+    "name": "Общеобразовательная школа № 203",
+    "address": "ул. Досбол би, 31",
+    "kind": "school",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "id": "378",
+    "district": "Турксибский",
+    "name": "Алматинский колледж пассажирского транспорта и технологий",
+    "address": "ул. Дегдар, 10/3",
+    "kind": "college",
+    "method": "none",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.960777,
+     43.335126
+    ]
+   },
+   "properties": {
+    "id": "379",
+    "district": "Турксибский",
+    "name": "Алматинский колледж телекоммуникаций и машиностроения",
+    "address": "ул. Заветная, 41",
+    "kind": "college",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.975163,
+     43.311263
+    ]
+   },
+   "properties": {
+    "id": "380",
+    "district": "Турксибский",
+    "name": "Ясли-сад № 147",
+    "address": "ул. Баймагамбетова, 215",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1394243867"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.977565,
+     43.316608
+    ]
+   },
+   "properties": {
+    "id": "381",
+    "district": "Турксибский",
+    "name": "Ясли-сад № 187",
+    "address": "мкр. Жас Канат, 129А",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1156136450"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.939271,
+     43.303948
+    ]
+   },
+   "properties": {
+    "id": "382",
+    "district": "Турксибский",
+    "name": "Ясли-сад № 118",
+    "address": "пр. Сейфуллина, 187",
+    "kind": "kindergarten",
+    "method": "osm",
+    "osm_id": "way/1149348760"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.973102,
+     43.351575
+    ]
+   },
+   "properties": {
+    "id": "383",
+    "district": "Турксибский",
+    "name": "Ясли-сад № 32",
+    "address": "ул. Магнитная, 4",
+    "kind": "kindergarten",
+    "method": "address",
+    "osm_id": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "id": "384",
+    "district": "Турксибский",
+    "name": "Новая школа",
+    "address": "мкр. Кайрат, между улицами 18 и 20",
+    "kind": "school",
+    "method": "none",
+    "osm_id": ""
+   }
+  }
+ ]
+}

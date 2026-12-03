@@ -4,7 +4,7 @@ struct MainTabView: View {
     var body: some View {
         TabView {
             TabScreen(titleKey: "tab.map") {
-                ComingSoonView(icon: "map", titleKey: "map.soon.title", bodyKey: "map.soon.body")
+                MapScreen()
             }
             .tabItem { Label(L10n.tr("tab.map"), systemImage: "map") }
 
