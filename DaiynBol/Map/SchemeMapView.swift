@@ -1,7 +1,7 @@
 import SwiftUI
 
 /// What part of the city is visible: centre in map metres + zoom in points per metre.
-struct MapCamera: Equatable {
+struct SchemeCamera: Equatable {
     var center: CGPoint
     var scale: CGFloat
 
@@ -9,10 +9,10 @@ struct MapCamera: Equatable {
     static let maxScale: CGFloat = 0.6     // a few blocks
     static let detailScale: CGFloat = 0.045 // from here markers get icons
 
-    static let almaty = MapCamera(center: Geo.project(lat: 43.245, lon: 76.905), scale: 0.0175)
+    static let almaty = SchemeCamera(center: Geo.project(lat: 43.245, lon: 76.905), scale: 0.0175)
 
-    func clamped() -> MapCamera {
-        MapCamera(center: center, scale: min(max(scale, Self.minScale), Self.maxScale))
+    func clamped() -> SchemeCamera {
+        SchemeCamera(center: center, scale: min(max(scale, Self.minScale), Self.maxScale))
     }
 
     func toScreen(_ p: CGPoint, in size: CGSize) -> CGPoint {
@@ -45,13 +45,20 @@ struct SchemeMapView: View {
     let points: [ReceptionPoint]
     let showPharmacies: Bool
     let selectedID: String?
-    @Binding var camera: MapCamera
+    @Binding var camera: SchemeCamera
+    /// Where the user is (GPS) or the spot they chose by hand.
+    var origin: Origin? = nil
+    /// Nearest point: a dashed straight line is drawn to it.
+    var routeTarget: CGPoint? = nil
+    /// When true, the next tap sets the manual location instead of selecting.
+    var picking: Bool = false
+    var onPick: (CGPoint) -> Void = { _ in }
     var onSelect: (MapSelection?) -> Void
 
     @Environment(\.colorScheme) private var colorScheme
     @EnvironmentObject private var settings: AppSettings
     @State private var dragAnchor: CGPoint?
-    @State private var pinchStart: MapCamera?
+    @State private var pinchStart: SchemeCamera?
 
     var body: some View {
         GeometryReader { geo in
@@ -69,12 +76,20 @@ struct SchemeMapView: View {
                     .font(.system(size: 8, weight: .heavy))
                     .foregroundStyle(.white)
                     .tag("pharmacy")
+                Image(systemName: "figure.stand")
+                    .font(.system(size: 13, weight: .bold))
+                    .foregroundStyle(Color.dynamic(light: 0xFFFFFF, dark: 0x151311))
+                    .tag("manual")
             }
             .background(mapBackground)
             .contentShape(Rectangle())
             .gesture(panGesture(size: size).simultaneously(with: zoomGesture(size: size)))
             .onTapGesture(coordinateSpace: .local) { location in
-                onSelect(hitTest(location, size: size))
+                if picking {
+                    onPick(camera.toMap(location, in: size))
+                } else {
+                    onSelect(hitTest(location, size: size))
+                }
             }
         }
         .clipped()
@@ -110,8 +125,8 @@ struct SchemeMapView: View {
                 // Keep the map point under the fingers in place while zooming.
                 let anchor = value.startLocation
                 let world = start.toMap(anchor, in: size)
-                let scale = min(max(start.scale * value.magnification, MapCamera.minScale), MapCamera.maxScale)
-                camera = MapCamera(
+                let scale = min(max(start.scale * value.magnification, SchemeCamera.minScale), SchemeCamera.maxScale)
+                camera = SchemeCamera(
                     center: CGPoint(x: world.x - (anchor.x - size.width / 2) / scale,
                                     y: world.y - (anchor.y - size.height / 2) / scale),
                     scale: scale)
@@ -178,21 +193,23 @@ struct SchemeMapView: View {
 
         // Pharmacies (reference layer, small and below official points)
         if showPharmacies {
-            let r: CGFloat = s > MapCamera.detailScale ? 7 : 3
+            let r: CGFloat = s > SchemeCamera.detailScale ? 7 : 3
             let teal = Color.dynamic(light: 0x0F766E, dark: 0x4FD1C5)
             for ph in data.pharmacies {
                 let p = camera.toScreen(ph.position, in: size)
                 guard p.x > -20, p.y > -20, p.x < size.width + 20, p.y < size.height + 20 else { continue }
                 let rect = CGRect(x: p.x - r, y: p.y - r, width: 2 * r, height: 2 * r)
                 ctx.fill(Path(roundedRect: rect, cornerRadius: r * 0.35), with: .color(teal))
-                if s > MapCamera.detailScale, let sym = ctx.resolveSymbol(id: "pharmacy") {
+                if s > SchemeCamera.detailScale, let sym = ctx.resolveSymbol(id: "pharmacy") {
                     ctx.draw(sym, at: p)
                 }
             }
         }
 
+        drawRoute(in: &ctx, size: size)
+
         // Official reception points
-        let detailed = s > MapCamera.detailScale
+        let detailed = s > SchemeCamera.detailScale
         var selectedPoint: (CGPoint, ReceptionPoint)?
         for pt in points {
             guard let pos = pt.position else { continue }
@@ -205,7 +222,51 @@ struct SchemeMapView: View {
             drawMarker(pt, at: p, detailed: true, selected: true, in: &ctx)
         }
 
+        drawOrigin(in: &ctx, size: size)
         drawScaleBar(in: &ctx, size: size)
+    }
+
+    /// Straight dashed line from the user to the nearest point ("по прямой").
+    private func drawRoute(in ctx: inout GraphicsContext, size: CGSize) {
+        guard let origin, let target = routeTarget, !origin.isFarFromAlmaty else { return }
+        var line = Path()
+        line.move(to: camera.toScreen(origin.position, in: size))
+        line.addLine(to: camera.toScreen(target, in: size))
+        let ink = Color.dynamic(light: 0x1B1714, dark: 0xF2EDE6)
+        ctx.stroke(line, with: .color(Color.dynamic(light: 0xFFFFFF, dark: 0x151311)),
+                   style: StrokeStyle(lineWidth: 5, lineCap: .round))
+        ctx.stroke(line, with: .color(ink),
+                   style: StrokeStyle(lineWidth: 2.5, lineCap: .round, dash: [6, 5]))
+    }
+
+    /// GPS: blue dot with accuracy circle. Manual: dark marker with a person.
+    private func drawOrigin(in ctx: inout GraphicsContext, size: CGSize) {
+        guard let origin else { return }
+        let p = camera.toScreen(origin.position, in: size)
+        let outline = Color.dynamic(light: 0xFFFFFF, dark: 0x151311)
+        switch origin.source {
+        case .gps:
+            let blue = Color.dynamic(light: 0x0A6CFF, dark: 0x4C9BFF)
+            if let acc = origin.accuracy {
+                let r = acc * camera.scale
+                if r > 12 {
+                    let rect = CGRect(x: p.x - r, y: p.y - r, width: 2 * r, height: 2 * r)
+                    ctx.fill(Path(ellipseIn: rect), with: .color(blue.opacity(0.12)))
+                    ctx.stroke(Path(ellipseIn: rect), with: .color(blue.opacity(0.35)), lineWidth: 1)
+                }
+            }
+            ctx.fill(Path(ellipseIn: CGRect(x: p.x - 10, y: p.y - 10, width: 20, height: 20)),
+                     with: .color(outline))
+            ctx.fill(Path(ellipseIn: CGRect(x: p.x - 7, y: p.y - 7, width: 14, height: 14)),
+                     with: .color(blue))
+        case .manual:
+            let ink = Color.dynamic(light: 0x1B1714, dark: 0xF2EDE6)
+            ctx.fill(Path(ellipseIn: CGRect(x: p.x - 16, y: p.y - 16, width: 32, height: 32)),
+                     with: .color(outline))
+            ctx.fill(Path(ellipseIn: CGRect(x: p.x - 14, y: p.y - 14, width: 28, height: 28)),
+                     with: .color(ink))
+            if let sym = ctx.resolveSymbol(id: "manual") { ctx.draw(sym, at: p) }
+        }
     }
 
     private func drawMarker(_ pt: ReceptionPoint, at p: CGPoint, detailed: Bool, selected: Bool,

@@ -1,18 +1,51 @@
+import MapKit
 import SwiftUI
 
-/// Map tab: offline scheme, category filters, zoom controls, list and legend.
+enum MapMode { case scheme, apple }
+
+/// Map tab: offline scheme (or Apple Maps when online), filters, controls,
+/// and the "nearest point" card under the map.
 struct MapScreen: View {
     private let data = MapData.shared
 
-    @State private var camera = MapCamera.almaty
+    @EnvironmentObject private var location: LocationService
+    @EnvironmentObject private var connectivity: Connectivity
+
+    @State private var camera = SchemeCamera.almaty
+    @State private var applePosition: MapCameraPosition = .automatic
+    @State private var mode: MapMode = .scheme
+    @State private var mapSize = CGSize(width: 393, height: 450)
     @State private var categories: Set<PointCategory> = Set(PointCategory.allCases)
     @State private var showPharmacies = false
     @State private var selection: MapSelection?
     @State private var showList = false
     @State private var showLegend = false
 
+    @State private var manualOrigin: CGPoint?
+    @State private var picking = false
+    @State private var centerWhenLocated = false
+    @State private var showLocationOff = false
+
     private var visiblePoints: [ReceptionPoint] {
         data.mappedPoints.filter { categories.contains($0.category) }
+    }
+
+    /// Manual spot wins over GPS: the user chose it on purpose.
+    private var origin: Origin? {
+        if let manualOrigin { return Origin(position: manualOrigin, source: .manual, accuracy: nil) }
+        guard let loc = location.location else { return nil }
+        return Origin(position: Geo.project(lat: loc.coordinate.latitude, lon: loc.coordinate.longitude),
+                      source: .gps, accuracy: CGFloat(loc.horizontalAccuracy))
+    }
+
+    /// Origin only when it is inside the city (otherwise distances are useless).
+    private var usableOrigin: Origin? {
+        guard let origin, !origin.isFarFromAlmaty else { return nil }
+        return origin
+    }
+
+    private var nearest: NearbyPoint? {
+        usableOrigin.flatMap { data.nearest(to: $0.position, count: 1).first }
     }
 
     var body: some View {
@@ -20,17 +53,41 @@ struct MapScreen: View {
             DataStatusBar()
             filterBar
             ZStack(alignment: .topTrailing) {
-                SchemeMapView(data: data,
-                              points: visiblePoints,
-                              showPharmacies: showPharmacies,
-                              selectedID: selection?.id,
-                              camera: $camera,
-                              onSelect: { selection = $0 })
+                mapLayer
+                    .background(GeometryReader { g in
+                        Color.clear
+                            .onAppear { mapSize = g.size }
+                            .onChange(of: g.size) { _, new in mapSize = new }
+                    })
                 mapControls
                     .padding(12)
             }
+            .overlay(alignment: .topLeading) {
+                modeSwitch.padding(12)
+            }
+            NearestCard(origin: origin,
+                        nearest: nearest,
+                        picking: picking,
+                        waitingForGPS: location.isAllowed && location.location == nil && manualOrigin == nil,
+                        onUseGPS: locateMe,
+                        onPick: { selection = nil; picking = true },
+                        onCancelPick: { picking = false },
+                        onClearManual: { manualOrigin = nil },
+                        onShow: { focus(on: $0) },
+                        onMore: { showList = true })
         }
         .background(Palette.paper)
+        .onAppear { location.start() }
+        .onDisappear { location.stop() }
+        .onChange(of: location.location) { _, _ in
+            if centerWhenLocated, manualOrigin == nil, origin != nil {
+                centerWhenLocated = false
+                showOriginAndNearest()
+            }
+        }
+        .onChange(of: connectivity.isOnline) { _, online in
+            if !online, mode == .apple { mode = .scheme }
+        }
         .toolbar {
             ToolbarItem(placement: .topBarLeading) {
                 Button {
@@ -43,7 +100,7 @@ struct MapScreen: View {
         .sheet(item: $selection) { sel in
             Group {
                 switch sel {
-                case .point(let p): PointDetailView(point: p)
+                case .point(let p): PointDetailView(point: p, distanceText: distanceText(to: p))
                 case .pharmacy(let ph): PharmacyDetailView(pharmacy: ph)
                 }
             }
@@ -52,15 +109,133 @@ struct MapScreen: View {
             .presentationBackgroundInteraction(.enabled(upThrough: .medium))
         }
         .sheet(isPresented: $showList) {
-            PointListView { point in
+            PointListView(origin: usableOrigin?.position) { point in
                 showList = false
                 focus(on: point)
             }
         }
         .sheet(isPresented: $showLegend) {
             LegendView()
-                .presentationDetents([.medium])
+                .presentationDetents([.medium, .large])
         }
+        .alert(L10n.tr("location.off.title"), isPresented: $showLocationOff) {
+            Button(L10n.tr("location.openSettings")) { LocationService.openSystemSettings() }
+            Button(L10n.tr("nearest.pickOnMap")) { picking = true }
+            Button(L10n.tr("common.cancel"), role: .cancel) {}
+        } message: {
+            T("location.off.body")
+        }
+    }
+
+    // MARK: Map
+
+    @ViewBuilder
+    private var mapLayer: some View {
+        switch mode {
+        case .scheme:
+            SchemeMapView(data: data,
+                          points: visiblePoints,
+                          showPharmacies: showPharmacies,
+                          selectedID: selection?.id,
+                          camera: $camera,
+                          origin: origin,
+                          routeTarget: nearest?.point.position,
+                          picking: picking,
+                          onPick: setManualOrigin,
+                          onSelect: { selection = $0 })
+        case .apple:
+            AppleMapView(points: visiblePoints,
+                         position: $applePosition,
+                         selectedID: appleSelection,
+                         origin: origin,
+                         routeTarget: nearest?.point.position,
+                         picking: picking,
+                         onPick: setManualOrigin,
+                         onCameraChange: { camera = SchemeCamera(region: $0, size: mapSize) })
+        }
+    }
+
+    /// Apple Maps selects by point id; the sheet works with MapSelection.
+    private var appleSelection: Binding<Int?> {
+        Binding(
+            get: { if case .point(let p) = selection { p.id } else { nil } },
+            set: { id in
+                if let id, let p = data.points.first(where: { $0.id == id }) {
+                    selection = .point(p)
+                } else if id == nil, case .point = selection {
+                    selection = nil
+                }
+            })
+    }
+
+    private var modeSwitch: some View {
+        HStack(spacing: 0) {
+            ModeButton(title: L10n.tr("map.mode.scheme"), isOn: mode == .scheme, enabled: true) {
+                mode = .scheme
+            }
+            ModeButton(title: "Apple Maps", isOn: mode == .apple, enabled: connectivity.isOnline) {
+                applePosition = .region(camera.region(in: mapSize))
+                mode = .apple
+            }
+            .accessibilityHint(connectivity.isOnline ? "" : L10n.tr("map.mode.needsInternet"))
+        }
+        .padding(3)
+        .background(Palette.surface, in: Capsule())
+        .overlay(Capsule().strokeBorder(Palette.line))
+        .shadow(color: .black.opacity(0.08), radius: 6, y: 2)
+    }
+
+    // MARK: Location
+
+    private func locateMe() {
+        manualOrigin = nil
+        picking = false
+        if location.isDenied {
+            showLocationOff = true
+            return
+        }
+        if location.isUndecided { location.requestPermission() }
+        location.start()
+        if origin != nil {
+            showOriginAndNearest()
+        } else {
+            centerWhenLocated = true
+        }
+    }
+
+    private func setManualOrigin(_ p: CGPoint) {
+        manualOrigin = p
+        picking = false
+        showOriginAndNearest()
+    }
+
+    /// Fit the user and the nearest point on screen together.
+    private func showOriginAndNearest() {
+        guard let o = usableOrigin else { return }
+        var cam: SchemeCamera
+        if let target = nearest?.point.position {
+            let dx = max(abs(target.x - o.position.x), 1)
+            let dy = max(abs(target.y - o.position.y), 1)
+            let fit = min(mapSize.width * 0.55 / dx, mapSize.height * 0.55 / dy)
+            cam = SchemeCamera(center: CGPoint(x: (o.position.x + target.x) / 2, y: (o.position.y + target.y) / 2),
+                               scale: min(fit, 0.25)).clamped()
+        } else {
+            cam = SchemeCamera(center: o.position, scale: 0.1)
+        }
+        move(to: cam)
+    }
+
+    private func move(to cam: SchemeCamera) {
+        withAnimation(.easeInOut(duration: 0.35)) {
+            camera = cam
+            if mode == .apple { applePosition = .region(cam.region(in: mapSize)) }
+        }
+    }
+
+    private func distanceText(to point: ReceptionPoint) -> String? {
+        guard let o = usableOrigin, let pos = point.position else { return nil }
+        return L10n.tr(o.source == .gps ? "point.distanceFromYou" : "point.distanceFromSpot",
+                       Distance.text(pos.distance(to: o.position)))
     }
 
     // MARK: Filters
@@ -91,13 +266,16 @@ struct MapScreen: View {
 
     private var mapControls: some View {
         VStack(spacing: 0) {
-            MapControlButton(symbol: "plus", label: L10n.tr("map.zoomIn")) { zoom(by: 2) }
-            Divider()
-            MapControlButton(symbol: "minus", label: L10n.tr("map.zoomOut")) { zoom(by: 0.5) }
-            Divider()
-            MapControlButton(symbol: "scope", label: L10n.tr("map.reset")) {
-                withAnimation(.easeInOut(duration: 0.3)) { camera = .almaty }
+            if mode == .scheme {
+                MapControlButton(symbol: "plus", label: L10n.tr("map.zoomIn")) { zoom(by: 2) }
+                Divider()
+                MapControlButton(symbol: "minus", label: L10n.tr("map.zoomOut")) { zoom(by: 0.5) }
+                Divider()
             }
+            MapControlButton(symbol: origin?.source == .gps ? "location.fill" : "location",
+                             label: L10n.tr("map.locate"), action: locateMe)
+            Divider()
+            MapControlButton(symbol: "scope", label: L10n.tr("map.reset")) { move(to: .almaty) }
             Divider()
             MapControlButton(symbol: "info.circle", label: L10n.tr("map.legend")) { showLegend = true }
         }
@@ -105,11 +283,12 @@ struct MapScreen: View {
         .background(Palette.surface, in: RoundedRectangle(cornerRadius: 12, style: .continuous))
         .overlay(RoundedRectangle(cornerRadius: 12, style: .continuous).strokeBorder(Palette.line))
         .shadow(color: .black.opacity(0.08), radius: 6, y: 2)
+        .padding(.top, mode == .apple ? 44 : 0) // leave room for Apple's compass
     }
 
     private func zoom(by factor: CGFloat) {
         withAnimation(.easeInOut(duration: 0.25)) {
-            camera = MapCamera(center: camera.center, scale: camera.scale * factor).clamped()
+            camera = SchemeCamera(center: camera.center, scale: camera.scale * factor).clamped()
         }
     }
 
@@ -118,11 +297,32 @@ struct MapScreen: View {
         // The detail card covers the lower half of the map, so put the point
         // in the upper part of the visible area instead of the exact centre.
         let scale = max(camera.scale, 0.12)
-        withAnimation(.easeInOut(duration: 0.35)) {
-            camera = MapCamera(center: CGPoint(x: pos.x, y: pos.y + 170 / scale), scale: scale)
-        }
+        let offset = mapSize.height * 0.22
+        move(to: SchemeCamera(center: CGPoint(x: pos.x, y: pos.y + offset / scale), scale: scale))
         categories.insert(point.category)
         selection = .point(point)
+    }
+}
+
+private struct ModeButton: View {
+    let title: String
+    let isOn: Bool
+    let enabled: Bool
+    let action: () -> Void
+
+    var body: some View {
+        Button(action: action) {
+            Text(verbatim: title)
+                .font(.footnote.weight(.semibold))
+                .foregroundStyle(isOn ? Palette.onRed : Palette.ink)
+                .padding(.horizontal, 12)
+                .frame(minHeight: 36)
+                .background(isOn ? Palette.red : Color.clear, in: Capsule())
+        }
+        .buttonStyle(.plain)
+        .disabled(!enabled)
+        .opacity(enabled ? 1 : 0.4)
+        .accessibilityAddTraits(isOn ? .isSelected : [])
     }
 }
 
@@ -219,6 +419,38 @@ struct LegendView: View {
                     }
                 } footer: {
                     T("legend.pharmacy.footer")
+                }
+                Section {
+                    Label {
+                        T("legend.gps")
+                    } icon: {
+                        Circle()
+                            .fill(Color.dynamic(light: 0x0A6CFF, dark: 0x4C9BFF))
+                            .frame(width: 14, height: 14)
+                            .overlay(Circle().strokeBorder(.white, lineWidth: 3).frame(width: 20, height: 20))
+                            .frame(width: 26, height: 26)
+                    }
+                    Label {
+                        T("legend.manual")
+                    } icon: {
+                        Image(systemName: "figure.stand")
+                            .font(.caption.weight(.bold))
+                            .foregroundStyle(Palette.paper)
+                            .frame(width: 26, height: 26)
+                            .background(Palette.ink, in: Circle())
+                    }
+                    Label {
+                        T("legend.line")
+                    } icon: {
+                        Path { p in
+                            p.move(to: CGPoint(x: 1, y: 13))
+                            p.addLine(to: CGPoint(x: 25, y: 13))
+                        }
+                        .stroke(Palette.ink, style: StrokeStyle(lineWidth: 2.5, dash: [5, 4]))
+                        .frame(width: 26, height: 26)
+                    }
+                } header: {
+                    T("legend.you")
                 }
             }
             .navigationTitle(L10n.tr("map.legend"))

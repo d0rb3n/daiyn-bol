@@ -3,6 +3,8 @@ import SwiftUI
 /// Card for one official reception point: what it is, where, and how sure we are.
 struct PointDetailView: View {
     let point: ReceptionPoint
+    var distanceText: String? = nil
+    @EnvironmentObject private var connectivity: Connectivity
 
     var body: some View {
         ScrollView {
@@ -32,7 +34,30 @@ struct PointDetailView: View {
                 }
                 .foregroundStyle(Palette.ink)
 
+                if let distanceText {
+                    Label {
+                        Text(verbatim: distanceText)
+                    } icon: {
+                        Image(systemName: "figure.walk")
+                    }
+                    .foregroundStyle(Palette.ink)
+                }
+
                 QualityNote(quality: point.quality)
+
+                if point.position != nil {
+                    VStack(alignment: .leading, spacing: 6) {
+                        Button {
+                            ExternalMaps.openWalkingRoute(to: point)
+                        } label: {
+                            Label(L10n.tr("point.openInMaps"), systemImage: "arrow.triangle.turn.up.right.diamond.fill")
+                        }
+                        .buttonStyle(CompactButtonStyle(filled: true))
+                        T(connectivity.isOnline ? "point.openInMaps.note" : "point.openInMaps.offline")
+                            .font(.caption)
+                            .foregroundStyle(Palette.inkSoft)
+                    }
+                }
 
                 VStack(alignment: .leading, spacing: 8) {
                     T("point.whatHappens.title").font(.headline)
@@ -139,6 +164,8 @@ struct PharmacyDetailView: View {
 /// Text alternative to the map: every official point, searchable, by district.
 /// Also lists the points we could not place on the map, so nothing is hidden.
 struct PointListView: View {
+    /// When known, the closest points are listed first with distances.
+    var origin: CGPoint? = nil
     var onSelect: (ReceptionPoint) -> Void
     @Environment(\.dismiss) private var dismiss
     @State private var query = ""
@@ -156,6 +183,17 @@ struct PointListView: View {
     var body: some View {
         NavigationStack {
             List {
+                if let origin, query.isEmpty {
+                    Section {
+                        ForEach(data.nearest(to: origin, count: 5)) { n in
+                            Button { onSelect(n.point) } label: {
+                                PointRow(point: n.point, distance: Distance.text(n.distance))
+                            }
+                        }
+                    } header: {
+                        T("list.nearby")
+                    }
+                }
                 let mapped = filtered.filter { $0.position != nil }
                 let districts = Dictionary(grouping: mapped, by: \.district).sorted { $0.key < $1.key }
                 ForEach(districts, id: \.key) { district, items in
@@ -192,6 +230,7 @@ struct PointListView: View {
 
 private struct PointRow: View {
     let point: ReceptionPoint
+    var distance: String? = nil
 
     var body: some View {
         HStack(alignment: .top, spacing: 12) {
@@ -205,6 +244,11 @@ private struct PointRow: View {
                 Text(verbatim: point.name)
                     .font(.body)
                     .foregroundStyle(Palette.ink)
+                if let distance {
+                    Text(verbatim: L10n.tr("nearest.distance", distance))
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundStyle(Palette.ink)
+                }
                 Text(verbatim: point.address)
                     .font(.subheadline)
                     .foregroundStyle(Palette.inkSoft)

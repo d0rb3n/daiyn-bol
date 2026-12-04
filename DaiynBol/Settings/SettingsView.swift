@@ -91,6 +91,7 @@ struct DataMapView: View {
         ("checklist", "datamap.checklist", "datamap.checklist.detail"),
         ("person.2", "datamap.plan", "datamap.plan.detail"),
         ("mappin.and.ellipse", "datamap.points", "datamap.points.detail"),
+        ("map", "datamap.applemaps", "datamap.applemaps.detail"),
     ]
 
     var body: some View {
