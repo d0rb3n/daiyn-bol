@@ -8,20 +8,31 @@ SDG 11.5 / 11.b, Sendai Framework.
 
 > This is **not** an official app of the Emergency Department. In danger, call **112**.
 
-## Status
+## What's in the app
 
-| Stage | What | State |
-|---|---|---|
-| 0 | Open data: 384 official reception points + OSM map layers | done |
-| 1 | App shell: 3 languages, onboarding & consent, settings, delete-all-data, data sources | done |
-| 2 | Offline scheme map with points | done |
-| 3 | GPS, nearest point, compass, Apple Maps | done |
-| 4 | "Shaking now / after shaking", myths & facts | done |
-| 5 | Emergency bag checklist (family plan and "I'm safe" SMS postponed) | done |
-| 6 | First aid, emergency numbers | done |
-| — | In-app display settings: text size, bold text, high contrast, black map icons | done |
-| 7 | SOS and accessibility drill | next |
-| 8 | Polish, accessibility audit, docs | |
+**Map** — works without internet
+- All 384 official reception points of Almaty (schools, kindergartens, colleges and universities, sports venues) on a built-in scheme map, plus pharmacies.
+- The nearest point to you by GPS, or to any spot you tap on the map: distance, walking time and a compass arrow.
+- Search and a list of all points by district. Each point shows its address, source and how exact its location is.
+- With internet, the same points can be shown on Apple Maps and opened as a walking route.
+
+**Prepare**
+- Emergency bag checklist based on the advice of the Kazakhstan Emergency Ministry and the Almaty Emergency Department, with official items marked.
+- A separate "if this is about you" group (glasses, hearing aids, children, pets) that is not counted in the progress.
+
+**Help** — works without internet
+- Step-by-step guides: "It is shaking now", "After the shaking", "If you are trapped".
+- Emergency numbers 112, 101, 102, 103, 104, called with one tap.
+- First aid: heavy bleeding, an unconscious person, fractures, crush injuries, burns.
+- Myths and facts: doorways, the "triangle of life", lifts, rumours about the next tremor and more.
+- Every screen names its sources.
+
+**Settings**
+- Kazakh, Russian and English.
+- Text size, bold text, high contrast and black map icons for colour-blind users, all inside the app.
+- A data map showing what is stored on the phone, and one button to delete it all.
+
+**Coming next:** SOS screen (flashlight and sound signal, started only by the user).
 
 ## Principles
 
