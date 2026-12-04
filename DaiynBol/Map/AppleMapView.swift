@@ -13,6 +13,7 @@ struct AppleMapView: View {
     var picking: Bool
     var onPick: (CGPoint) -> Void
     var onCameraChange: (MKCoordinateRegion) -> Void
+    @EnvironmentObject private var settings: AppSettings
 
     var body: some View {
         MapReader { proxy in
@@ -23,7 +24,7 @@ struct AppleMapView: View {
                     if let lat = p.lat, let lon = p.lon {
                         Marker(p.name, systemImage: p.category.symbol,
                                coordinate: CLLocationCoordinate2D(latitude: lat, longitude: lon))
-                            .tint(p.category.color)
+                            .tint(settings.monoIcons ? Color.black : p.category.color)
                             .tag(p.id)
                     }
                 }

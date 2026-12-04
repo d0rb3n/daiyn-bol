@@ -242,16 +242,18 @@ private struct CompassArrow: View {
     let bearing: Double
     let color: Color
     @ObservedObject var compass: Compass
+    @EnvironmentObject private var settings: AppSettings
 
     var body: some View {
         let angle = bearing - (compass.heading ?? 0)
+        let mono = settings.monoIcons
         Image(systemName: "location.north.fill")
             .font(.title3.weight(.bold))
-            .foregroundStyle(.white)
+            .foregroundStyle(mono ? Palette.paper : .white)
             .rotationEffect(.degrees(angle))
             .animation(.easeOut(duration: 0.2), value: angle)
             .frame(width: 48, height: 48)
-            .background(color, in: Circle())
+            .background(mono ? Palette.ink : color, in: Circle())
             .accessibilityHidden(true)
     }
 }

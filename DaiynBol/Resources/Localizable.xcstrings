@@ -2416,6 +2416,213 @@
         }
       }
     },
+    "display.bold": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bold text"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Жирный текст"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Қалың мәтін"
+          }
+        }
+      }
+    },
+    "display.contrast": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "High contrast"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Высокий контраст"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Жоғары контраст"
+          }
+        }
+      }
+    },
+    "display.footer": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "These apply only inside this app. When a switch is off, your iPhone settings are used."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Действуют только в этом приложении. Если переключатель выключен, работает как в настройках iPhone."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Тек осы қосымшада әрекет етеді. Ауыстырғыш өшірулі болса, iPhone баптаулары қолданылады."
+          }
+        }
+      }
+    },
+    "display.mono": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Black icons on the map"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чёрные значки на карте"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Картадағы қара белгішелер"
+          }
+        }
+      }
+    },
+    "display.mono.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For people who find colours hard to tell apart"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Для тех, кто плохо различает цвета"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Түстерді ажырату қиын адамдарға"
+          }
+        }
+      }
+    },
+    "display.size.large": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Large"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Крупный"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ірі"
+          }
+        }
+      }
+    },
+    "display.size.larger": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Larger"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Очень крупный"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Өте ірі"
+          }
+        }
+      }
+    },
+    "display.size.largest": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Largest"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Максимальный"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ең ірі"
+          }
+        }
+      }
+    },
+    "display.size.system": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As in iPhone settings"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Как в настройках iPhone"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "iPhone баптауларындағыдай"
+          }
+        }
+      }
+    },
     "dist.km": {
       "extractionState": "manual",
       "localizations": {
@@ -4791,19 +4998,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Removes the language and checklist marks from this phone and starts the first-time setup again."
+            "value": "Removes the language, display settings and checklist marks from this phone and starts the first-time setup again."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удаляет с телефона язык и отметки чек-листа и заново запускает первую настройку."
+            "value": "Удаляет с телефона язык, настройки отображения и отметки чек-листа и заново запускает первую настройку."
           }
         },
         "kk": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Телефоннан тілді және тізім белгілерін жояды да, бастапқы баптауды қайта бастайды."
+            "value": "Телефоннан тілді, көрініс баптауларын және тізім белгілерін жояды да, бастапқы баптауды қайта бастайды."
           }
         }
       }
@@ -4827,6 +5034,29 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Мұны қайтару мүмкін емес. Ресми жиналу пункттері қосымшада қалады."
+          }
+        }
+      }
+    },
+    "settings.display": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Display"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отображение"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Көрініс"
           }
         }
       }
@@ -4942,6 +5172,29 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Құпиялық"
+          }
+        }
+      }
+    },
+    "settings.textSize": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text size"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Размер текста"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Мәтін өлшемі"
           }
         }
       }

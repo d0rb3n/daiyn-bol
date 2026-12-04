@@ -10,11 +10,8 @@ struct PointDetailView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
                 HStack(spacing: 10) {
-                    Image(systemName: point.category.symbol)
-                        .font(.body.weight(.bold))
-                        .foregroundStyle(.white)
-                        .frame(width: 36, height: 36)
-                        .background(point.category.color, in: Circle())
+                    CategoryIcon(symbol: point.category.symbol, color: point.category.color,
+                                 size: 36)
                         .accessibilityHidden(true)
                     VStack(alignment: .leading, spacing: 2) {
                         MetaLabel(text: L10n.tr(point.category.titleKey))
@@ -234,11 +231,7 @@ private struct PointRow: View {
 
     var body: some View {
         HStack(alignment: .top, spacing: 12) {
-            Image(systemName: point.category.symbol)
-                .font(.caption.weight(.bold))
-                .foregroundStyle(.white)
-                .frame(width: 28, height: 28)
-                .background(point.category.color, in: Circle())
+            CategoryIcon(symbol: point.category.symbol, color: point.category.color)
                 .accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 3) {
                 Text(verbatim: point.name)

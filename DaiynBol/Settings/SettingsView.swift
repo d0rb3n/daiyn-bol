@@ -29,6 +29,50 @@ struct SettingsView: View {
                 }
 
                 Section {
+                    ForEach(TextSizeOption.allCases) { option in
+                        Button {
+                            settings.textSize = option
+                        } label: {
+                            HStack {
+                                T(option.titleKey).foregroundStyle(Palette.ink)
+                                Spacer()
+                                if settings.textSize == option {
+                                    Image(systemName: "checkmark").foregroundStyle(Palette.red)
+                                }
+                            }
+                        }
+                        .accessibilityAddTraits(settings.textSize == option ? .isSelected : [])
+                    }
+                } header: {
+                    T("settings.textSize")
+                }
+
+                Section {
+                    Toggle(isOn: $settings.boldText) {
+                        Label(L10n.tr("display.bold"), systemImage: "bold")
+                    }
+                    Toggle(isOn: $settings.highContrast) {
+                        Label(L10n.tr("display.contrast"), systemImage: "circle.lefthalf.filled")
+                    }
+                    Toggle(isOn: $settings.monoIcons) {
+                        Label {
+                            VStack(alignment: .leading, spacing: 2) {
+                                T("display.mono")
+                                T("display.mono.note")
+                                    .font(.footnote)
+                                    .foregroundStyle(Palette.inkSoft)
+                            }
+                        } icon: {
+                            Image(systemName: "book.circle")
+                        }
+                    }
+                } header: {
+                    T("settings.display")
+                } footer: {
+                    T("display.footer")
+                }
+
+                Section {
                     HStack {
                         Label(L10n.tr("settings.location"), systemImage: "location")
                         Spacer()

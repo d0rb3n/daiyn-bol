@@ -32,5 +32,7 @@ struct RootView: View {
         .id(settings.language)
         .environment(\.locale, settings.language.locale)
         .tint(Palette.red)
+        // In-app text size, bold text and contrast (Settings → Display).
+        .onAppear { settings.applyDisplay() }
     }
 }

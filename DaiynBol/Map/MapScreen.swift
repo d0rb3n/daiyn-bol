@@ -250,7 +250,7 @@ struct MapScreen: View {
                     }
                 }
                 FilterChip(title: L10n.tr("category.pharmacy"), symbol: "cross.fill",
-                           color: Color.dynamic(light: 0x0F766E, dark: 0x4FD1C5),
+                           color: Palette.pharmacy,
                            isOn: showPharmacies) {
                     showPharmacies.toggle()
                 }
@@ -332,12 +332,15 @@ private struct FilterChip: View {
     let color: Color
     let isOn: Bool
     let action: () -> Void
+    @EnvironmentObject private var settings: AppSettings
 
     var body: some View {
+        // Black icons mode: the chip is black and white too, the picture tells the type.
+        let color = settings.monoIcons ? Palette.ink : self.color
         Button(action: action) {
             HStack(spacing: 6) {
                 Image(systemName: symbol)
-                    .font(.caption.weight(.bold))
+                    .font(.system(size: 11, weight: .bold))
                     .foregroundStyle(isOn ? Palette.surface : color)
                     .frame(width: 22, height: 22)
                     .background(isOn ? color : Color.clear, in: Circle())
@@ -387,11 +390,7 @@ struct LegendView: View {
                         Label {
                             T(cat.titleKey)
                         } icon: {
-                            Image(systemName: cat.symbol)
-                                .font(.caption.weight(.bold))
-                                .foregroundStyle(.white)
-                                .frame(width: 26, height: 26)
-                                .background(cat.color, in: Circle())
+                            CategoryIcon(symbol: cat.symbol, color: cat.color, size: 26)
                         }
                     }
                     Label {
@@ -410,12 +409,8 @@ struct LegendView: View {
                     Label {
                         T("category.pharmacy")
                     } icon: {
-                        Image(systemName: "cross.fill")
-                            .font(.caption2.weight(.heavy))
-                            .foregroundStyle(.white)
-                            .frame(width: 22, height: 22)
-                            .background(Color.dynamic(light: 0x0F766E, dark: 0x4FD1C5),
-                                        in: RoundedRectangle(cornerRadius: 6))
+                        CategoryIcon(symbol: "cross.fill", color: Palette.pharmacy, size: 22,
+                                     weight: .heavy, rounded: true)
                     }
                 } footer: {
                     T("legend.pharmacy.footer")

@@ -76,6 +76,21 @@ struct SchemeMapView: View {
                     .font(.system(size: 8, weight: .heavy))
                     .foregroundStyle(.white)
                     .tag("pharmacy")
+                // Black pictograms for the "black icons" mode (big and small zoom).
+                ForEach(PointCategory.allCases) { cat in
+                    Image(systemName: cat.symbol)
+                        .font(.system(size: 11, weight: .bold))
+                        .foregroundStyle(.black)
+                        .tag("mono-" + cat.rawValue)
+                    Image(systemName: cat.symbol)
+                        .font(.system(size: 7.5, weight: .bold))
+                        .foregroundStyle(.black)
+                        .tag("mono-s-" + cat.rawValue)
+                }
+                Image(systemName: "cross.fill")
+                    .font(.system(size: 8, weight: .heavy))
+                    .foregroundStyle(.black)
+                    .tag("mono-pharmacy")
                 Image(systemName: "figure.stand")
                     .font(.system(size: 13, weight: .bold))
                     .foregroundStyle(Color.dynamic(light: 0xFFFFFF, dark: 0x151311))
@@ -173,8 +188,8 @@ struct SchemeMapView: View {
                    style: StrokeStyle(lineWidth: s > 0.05 ? 2 : 1.2, lineCap: .round, lineJoin: .round))
 
         // Roads: casing first, then fill, minor roads below major ones.
-        let roadFill = Color.dynamic(light: 0xFFFFFF, dark: 0x3A3631)
-        let roadCasing = Color.dynamic(light: 0xCFC3B3, dark: 0x0E0D0C)
+        let roadFill = Color.dynamic(light: 0xFFFFFF, dark: 0x3A3631, hcDark: 0x5A534B)
+        let roadCasing = Color.dynamic(light: 0xCFC3B3, dark: 0x0E0D0C, hcLight: 0x8A7F73, hcDark: 0x000000)
         let widths: [CGFloat] = [
             s > 0.05 ? 5 : 3.2,
             s > 0.05 ? 4 : 2.4,
@@ -193,14 +208,21 @@ struct SchemeMapView: View {
 
         // Pharmacies (reference layer, small and below official points)
         if showPharmacies {
-            let r: CGFloat = s > SchemeCamera.detailScale ? 7 : 3
-            let teal = Color.dynamic(light: 0x0F766E, dark: 0x4FD1C5)
+            let mono = settings.monoIcons
+            let r: CGFloat = s > SchemeCamera.detailScale ? 7 : (mono ? 4 : 3)
             for ph in data.pharmacies {
                 let p = camera.toScreen(ph.position, in: size)
                 guard p.x > -20, p.y > -20, p.x < size.width + 20, p.y < size.height + 20 else { continue }
                 let rect = CGRect(x: p.x - r, y: p.y - r, width: 2 * r, height: 2 * r)
-                ctx.fill(Path(roundedRect: rect, cornerRadius: r * 0.35), with: .color(teal))
-                if s > SchemeCamera.detailScale, let sym = ctx.resolveSymbol(id: "pharmacy") {
+                let square = Path(roundedRect: rect, cornerRadius: r * 0.35)
+                if mono {
+                    ctx.fill(square, with: .color(.white))
+                    ctx.stroke(square, with: .color(.black), lineWidth: 1.2)
+                } else {
+                    ctx.fill(square, with: .color(Palette.pharmacy))
+                }
+                if s > SchemeCamera.detailScale,
+                   let sym = ctx.resolveSymbol(id: mono ? "mono-pharmacy" : "pharmacy") {
                     ctx.draw(sym, at: p)
                 }
             }
@@ -271,24 +293,34 @@ struct SchemeMapView: View {
 
     private func drawMarker(_ pt: ReceptionPoint, at p: CGPoint, detailed: Bool, selected: Bool,
                             in ctx: inout GraphicsContext) {
-        let color = pt.category.color
-        let r: CGFloat = selected ? 16 : (detailed ? 11 : 4.5)
+        let mono = settings.monoIcons
+        // In "black icons" mode: white disc, black ring, black pictogram — the
+        // pictogram stays visible even zoomed out, so no colour is needed at all.
+        let color = mono ? Color.black : pt.category.color
+        let r: CGFloat = selected ? 16 : (detailed ? 11 : (mono ? 7.5 : 4.5))
         let rect = CGRect(x: p.x - r, y: p.y - r, width: 2 * r, height: 2 * r)
         let outline = Color.dynamic(light: 0xFFFFFF, dark: 0x151311)
 
         if selected {
             let halo = rect.insetBy(dx: -6, dy: -6)
-            ctx.fill(Path(ellipseIn: halo), with: .color(color.opacity(0.25)))
+            ctx.fill(Path(ellipseIn: halo), with: .color(color.opacity(mono ? 0.3 : 0.25)))
         }
-        ctx.fill(Path(ellipseIn: rect.insetBy(dx: -1.5, dy: -1.5)), with: .color(outline))
-        ctx.fill(Path(ellipseIn: rect), with: .color(color))
+        if mono {
+            ctx.fill(Path(ellipseIn: rect), with: .color(.white))
+            ctx.stroke(Path(ellipseIn: rect), with: .color(.black), lineWidth: selected ? 2 : 1.4)
+        } else {
+            ctx.fill(Path(ellipseIn: rect.insetBy(dx: -1.5, dy: -1.5)), with: .color(outline))
+            ctx.fill(Path(ellipseIn: rect), with: .color(color))
+        }
 
         if pt.quality.isApproximate {
             // Approximate location: dashed ring, so it is not shown by colour alone.
-            ctx.stroke(Path(ellipseIn: rect.insetBy(dx: -4, dy: -4)), with: .color(color),
+            let ring = Color.dynamic(light: 0x000000, dark: 0xFFFFFF)
+            ctx.stroke(Path(ellipseIn: rect.insetBy(dx: -4, dy: -4)), with: .color(mono ? ring : color),
                        style: StrokeStyle(lineWidth: 1.5, dash: [3, 2.5]))
         }
-        if detailed, let sym = ctx.resolveSymbol(id: pt.category.rawValue) {
+        let symbolID = mono ? (detailed ? "mono-" : "mono-s-") + pt.category.rawValue : pt.category.rawValue
+        if detailed || mono, let sym = ctx.resolveSymbol(id: symbolID) {
             ctx.draw(sym, at: p)
         }
     }
@@ -299,7 +331,7 @@ struct SchemeMapView: View {
         let maxRank = s > 0.09 ? 2 : (s > 0.05 ? 1 : 0)
         var taken: [CGRect] = []
         var drawn = 0
-        let ink = Color.dynamic(light: 0x4A423A, dark: 0xC9BFB3)
+        let ink = Color.dynamic(light: 0x4A423A, dark: 0xC9BFB3, hcLight: 0x1B1714, hcDark: 0xF2EDE6)
         for label in data.labels where label.rank <= maxRank {
             let p = camera.toScreen(label.anchor, in: size)
             guard p.x > 0, p.y > 0, p.x < size.width, p.y < size.height else { continue }
