@@ -5,6 +5,7 @@ final class AppSettings: ObservableObject {
     private enum Key {
         static let language = "app.language"
         static let onboardingDone = "app.onboardingDone"
+        static let checklist = "checklist.done"
     }
 
     private let defaults = UserDefaults.standard
@@ -20,10 +21,16 @@ final class AppSettings: ObservableObject {
         didSet { defaults.set(onboardingDone, forKey: Key.onboardingDone) }
     }
 
+    /// Ids of go-bag items the user has packed.
+    @Published var packed: Set<String> {
+        didSet { defaults.set(Array(packed).sorted(), forKey: Key.checklist) }
+    }
+
     init() {
         let saved = defaults.string(forKey: Key.language).flatMap(AppLanguage.init(rawValue:))
         language = saved ?? .systemDefault
         onboardingDone = defaults.bool(forKey: Key.onboardingDone)
+        packed = Set(defaults.stringArray(forKey: Key.checklist) ?? [])
         L10n.language = language
     }
 
@@ -34,6 +41,7 @@ final class AppSettings: ObservableObject {
             defaults.removePersistentDomain(forName: id)
         }
         onboardingDone = false
+        packed = []
         language = .systemDefault
     }
 }

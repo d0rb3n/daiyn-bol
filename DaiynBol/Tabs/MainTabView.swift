@@ -9,7 +9,7 @@ struct MainTabView: View {
             .tabItem { Label(L10n.tr("tab.map"), systemImage: "map") }
 
             TabScreen(titleKey: "tab.prepare") {
-                ComingSoonView(icon: "checklist", titleKey: "prepare.soon.title", bodyKey: "prepare.soon.body")
+                PrepareView()
             }
             .tabItem { Label(L10n.tr("tab.prepare"), systemImage: "checklist") }
 

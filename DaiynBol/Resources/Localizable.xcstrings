@@ -369,6 +369,1340 @@
         }
       }
     },
+    "bag.a11y.notPacked": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "not packed"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "не собрано"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "жиналмаған"
+          }
+        }
+      }
+    },
+    "bag.a11y.packed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "packed"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "собрано"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "жиналды"
+          }
+        }
+      }
+    },
+    "bag.baby": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baby food, nappies, a favourite toy"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Детское питание, подгузники, любимая игрушка"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Балалар тағамы, жаялық, сүйікті ойыншық"
+          }
+        }
+      }
+    },
+    "bag.blanket": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blanket or emergency foil blanket"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Одеяло или термоодеяло"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Көрпе немесе термокөрпе"
+          }
+        }
+      }
+    },
+    "bag.canned": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Canned food and a can opener"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Консервы и открывалка"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Консервілер және ашқыш"
+          }
+        }
+      }
+    },
+    "bag.cash": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cash in small notes"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Наличные мелкими купюрами"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ұсақ купюралы қолма-қол ақша"
+          }
+        }
+      }
+    },
+    "bag.cash.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Card terminals and ATMs may not work without electricity."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Без электричества терминалы и банкоматы могут не работать."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Электр болмаса, терминалдар мен банкоматтар жұмыс істемеуі мүмкін."
+          }
+        }
+      }
+    },
+    "bag.childcard": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A card in the child's pocket with parents' names and phones"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Карточка в кармане ребёнка с именами и телефонами родителей"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Баланың қалтасындағы ата-анасының аты мен телефоны жазылған карточка"
+          }
+        }
+      }
+    },
+    "bag.childcard.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If you get separated, it helps others find you."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Если вы потеряетесь, она поможет вас найти."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Адасып қалсаңыз, сізді табуға көмектеседі."
+          }
+        }
+      }
+    },
+    "bag.clothes": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warm clothes and spare underwear"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тёплая одежда и сменное бельё"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Жылы киім және ауыстыратын іш киім"
+          }
+        }
+      }
+    },
+    "bag.contacts": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Family phone numbers written on paper"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Телефоны родных, записанные на бумаге"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Қағазға жазылған туыстардың телефондары"
+          }
+        }
+      }
+    },
+    "bag.contacts.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In case your phone dies or breaks."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "На случай, если телефон сядет или разобьётся."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Телефон отырып қалса немесе сынса."
+          }
+        }
+      }
+    },
+    "bag.copies": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copies of documents in a waterproof bag"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Копии документов в водонепроницаемом пакете"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Су өткізбейтін пакеттегі құжат көшірмелері"
+          }
+        }
+      }
+    },
+    "bag.copies.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If the originals are lost, copies make it easier to restore them."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Если оригиналы потеряются, по копиям их легче восстановить."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Түпнұсқа жоғалса, көшірме арқылы қалпына келтіру оңай."
+          }
+        }
+      }
+    },
+    "bag.docs": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ID cards and children's birth certificates"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удостоверения личности и свидетельства о рождении детей"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Жеке куәліктер және балалардың туу туралы куәліктері"
+          }
+        }
+      }
+    },
+    "bag.energy": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "High-calorie food: nuts, chocolate, crackers"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Калорийная еда: орехи, шоколад, галеты"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Калориялы тамақ: жаңғақ, шоколад, галета"
+          }
+        }
+      }
+    },
+    "bag.firstaid": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "First-aid kit: bandages, plasters, antiseptic, painkillers"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Аптечка: бинт, пластырь, антисептик, обезболивающее"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Дәрі қобдишасы: бинт, пластырь, антисептик, ауырсынуды басатын дәрі"
+          }
+        }
+      }
+    },
+    "bag.firstaid.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Almaty rescuers advise packing it first."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Спасатели ДЧС Алматы советуют класть её первой."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Алматы ТЖД құтқарушылары оны бірінші салуға кеңес береді."
+          }
+        }
+      }
+    },
+    "bag.flashlight": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flashlight and spare batteries"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Фонарик и запасные батарейки"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Қалта шам және қосалқы батареялар"
+          }
+        }
+      }
+    },
+    "bag.glasses": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spare glasses or contact lenses"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Запасные очки или линзы"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Қосалқы көзілдірік немесе линзалар"
+          }
+        }
+      }
+    },
+    "bag.group.docs": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documents and money"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Документы и деньги"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Құжаттар мен ақша"
+          }
+        }
+      }
+    },
+    "bag.group.food": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Water and food"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вода и еда"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Су мен тамақ"
+          }
+        }
+      }
+    },
+    "bag.group.health": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "First aid and hygiene"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Аптечка и гигиена"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Дәрі қобдишасы және гигиена"
+          }
+        }
+      }
+    },
+    "bag.group.light": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Light and signal"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Свет и связь"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Жарық және байланыс"
+          }
+        }
+      }
+    },
+    "bag.group.personal": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If this is about you"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Если это про вас"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Егер бұл сізге қатысты болса"
+          }
+        }
+      }
+    },
+    "bag.group.personal.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only what your family needs. These items are not counted in the total."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Только то, что нужно вашей семье. Эти пункты не входят в общий счёт."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Тек отбасыңызға керегі. Бұл тармақтар жалпы есепке кірмейді."
+          }
+        }
+      }
+    },
+    "bag.group.warm": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warmth"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тепло"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Жылу"
+          }
+        }
+      }
+    },
+    "bag.hearing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hearing aid batteries"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Батарейки для слухового аппарата"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Есту аппаратына арналған батареялар"
+          }
+        }
+      }
+    },
+    "bag.hygiene": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hygiene: toothbrush, soap, wet wipes"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Гигиена: зубная щётка, мыло, влажные салфетки"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Гигиена: тіс щеткасы, сабын, дымқыл майлықтар"
+          }
+        }
+      }
+    },
+    "bag.masks": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Masks and work gloves"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Маски и рабочие перчатки"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Маскалар және жұмыс қолғаптары"
+          }
+        }
+      }
+    },
+    "bag.masks.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "After damage there is a lot of dust and broken glass."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "После разрушений много пыли и битого стекла."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Қираудан кейін шаң мен сынған шыны көп болады."
+          }
+        }
+      }
+    },
+    "bag.matches": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Matches or a lighter"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Спички или зажигалка"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Сіріңке немесе оттық"
+          }
+        }
+      }
+    },
+    "bag.meds": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medicines you take every day, for a few days"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Лекарства, которые вы принимаете постоянно, на несколько дней"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Үнемі ішетін дәрілеріңіз, бірнеше күнге"
+          }
+        }
+      }
+    },
+    "bag.meds.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "With a note of the names and doses."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "С запиской: названия и дозировки."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Атаулары мен мөлшері жазылған қағазбен."
+          }
+        }
+      }
+    },
+    "bag.mobility": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Walking stick, wheelchair charger and other aids"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Трость, зарядка для коляски и другие средства"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Таяқ, арбаның зарядтағышы және басқа құралдар"
+          }
+        }
+      }
+    },
+    "bag.officialTag": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "EMERCOM"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "МЧС"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ТЖМ"
+          }
+        }
+      }
+    },
+    "bag.officialTag.a11y": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recommended by the Emergency Ministry"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Рекомендует МЧС"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ТЖМ ұсынады"
+          }
+        }
+      }
+    },
+    "bag.pet": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pet food, water, lead or carrier"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Корм и вода для питомца, поводок или переноска"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Үй жануарына жем мен су, қарғыбау немесе тасымалдағыш"
+          }
+        }
+      }
+    },
+    "bag.powerbank": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Charged power bank and cable"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Заряженный пауэрбанк и кабель"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Зарядталған пауэрбанк және кабель"
+          }
+        }
+      }
+    },
+    "bag.progress": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ld of %ld packed"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Собрано %ld из %ld"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%2$ld ішінен %1$ld жиналды"
+          }
+        }
+      }
+    },
+    "bag.progress.done": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everything is packed"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Всё собрано"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Бәрі жиналды"
+          }
+        }
+      }
+    },
+    "bag.radio": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Battery-powered radio"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Радиоприёмник на батарейках"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Батареямен жұмыс істейтін радио"
+          }
+        }
+      }
+    },
+    "bag.radio.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To hear official news when there is no internet or power."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чтобы слышать официальные новости без интернета и электричества."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Интернет пен электр болмағанда ресми жаңалықтарды есту үшін."
+          }
+        }
+      }
+    },
+    "bag.reset": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear all marks"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Снять все отметки"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Барлық белгіні алу"
+          }
+        }
+      }
+    },
+    "bag.reset.confirm": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Снять"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Алу"
+          }
+        }
+      }
+    },
+    "bag.reset.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear all checklist marks?"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Снять все отметки чек-листа?"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Тізімдегі барлық белгіні алу керек пе?"
+          }
+        }
+      }
+    },
+    "bag.shoes": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sturdy closed shoes"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Крепкая закрытая обувь"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Берік жабық аяқ киім"
+          }
+        }
+      }
+    },
+    "bag.shoes.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep them near your bed too: there may be glass on the floor."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Держите её и у кровати: на полу может быть стекло."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Төсектің жанында да ұстаңыз: еденде шыны болуы мүмкін."
+          }
+        }
+      }
+    },
+    "bag.source": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Based on the Kazakhstan Emergency Ministry and Almaty Emergency Department advice (January 2024). Items without the tag were added by the app authors."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Основа — рекомендации МЧС РК и ДЧС г. Алматы (январь 2024). Пункты без отметки добавили авторы приложения."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Негізі — ҚР ТЖМ және Алматы қ. ТЖД ұсынымдары (2024 жылғы қаңтар). Белгісіз тармақтарды қосымша авторлары қосқан."
+          }
+        }
+      }
+    },
+    "bag.source.tag": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "— in the official recommendation"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "— есть в официальной рекомендации"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "— ресми ұсынымда бар"
+          }
+        }
+      }
+    },
+    "bag.tip.check": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check the bag every six months: water, batteries, medicines and expiry dates."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Раз в полгода проверяйте сумку: вода, батарейки, лекарства и сроки годности."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Жарты жылда бір рет сөмкені тексеріңіз: су, батареялар, дәрілер және жарамдылық мерзімі."
+          }
+        }
+      }
+    },
+    "bag.tip.door": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep it by the front door, and make sure everyone at home knows where it is."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Держите её у входной двери, и пусть все дома знают, где она."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Оны кіре берістегі есіктің жанында ұстаңыз, үйдегілердің бәрі оның қайда екенін білсін."
+          }
+        }
+      }
+    },
+    "bag.tip.each": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One bag for each family member."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отдельная сумка для каждого члена семьи."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Отбасының әр мүшесіне жеке сөмке."
+          }
+        }
+      }
+    },
+    "bag.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Emergency bag"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тревожный чемоданчик"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Төтенше жағдай сөмкесі"
+          }
+        }
+      }
+    },
+    "bag.water": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drinking water"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Питьевая вода"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ауыз су"
+          }
+        }
+      }
+    },
+    "bag.water.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Ministry advises 3–4 litres per person a day in winter and 5–6 litres in summer."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "МЧС советует 3–4 литра на человека в сутки зимой и 5–6 литров летом."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ТЖМ қыста адамға тәулігіне 3–4 литр, жазда 5–6 литр ұсынады."
+          }
+        }
+      }
+    },
+    "bag.whistle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Whistle"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Свисток"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ысқырық"
+          }
+        }
+      }
+    },
+    "bag.whistle.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A whistle carries farther than a voice and saves strength if you need to call for help."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Свист слышно дальше голоса, и он бережёт силы, если нужно звать на помощь."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ысқырық дауыстан алысқа естіледі және көмекке шақырғанда күш сақтайды."
+          }
+        }
+      }
+    },
     "category.education": {
       "extractionState": "manual",
       "localizations": {
@@ -3457,19 +4791,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Removes your language, checklist marks and family plan from this phone and restarts the setup."
+            "value": "Removes the language and checklist marks from this phone and starts the first-time setup again."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удаляет с телефона язык, отметки чек-листа и план семьи и заново запускает первую настройку."
+            "value": "Удаляет с телефона язык и отметки чек-листа и заново запускает первую настройку."
           }
         },
         "kk": {
           "stringUnit": {
             "state": "needs_review",
-            "value": "Телефоннан тілді, тізім белгілерін және отбасы жоспарын жояды және бастапқы баптауды қайта бастайды."
+            "value": "Телефоннан тілді және тізім белгілерін жояды да, бастапқы баптауды қайта бастайды."
           }
         }
       }
