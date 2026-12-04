@@ -6073,6 +6073,29 @@
         }
       }
     },
+    "nearest.backToNearest": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show nearest"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показать ближайший"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ең жақынын көрсету"
+          }
+        }
+      }
+    },
     "nearest.byGPS": {
       "extractionState": "manual",
       "localizations": {
@@ -6115,6 +6138,29 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "белгі бойынша"
+          }
+        }
+      }
+    },
+    "nearest.chosen": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chosen point"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выбранный пункт"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Таңдалған пункт"
           }
         }
       }

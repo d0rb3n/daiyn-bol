@@ -25,6 +25,9 @@ struct MapScreen: View {
     @State private var picking = false
     @State private var centerWhenLocated = false
     @State private var showLocationOff = false
+    /// A point the user tapped. Until then (and after "show nearest") the card,
+    /// the dashed line and the arrow lead to the nearest point.
+    @State private var chosen: ReceptionPoint?
 
     private var visiblePoints: [ReceptionPoint] {
         data.mappedPoints.filter { categories.contains($0.category) }
@@ -48,6 +51,19 @@ struct MapScreen: View {
         usableOrigin.flatMap { data.nearest(to: $0.position, count: 1).first }
     }
 
+    /// Where the card and the line lead: the chosen point, or else the nearest.
+    private var target: NearbyPoint? {
+        if let chosen, let o = usableOrigin, let pos = chosen.position {
+            return NearbyPoint(point: chosen, distance: pos.distance(to: o.position))
+        }
+        return nearest
+    }
+
+    private var isChosen: Bool {
+        guard let chosen, let target else { return false }
+        return target.point.id == chosen.id && chosen.id != nearest?.point.id
+    }
+
     var body: some View {
         VStack(spacing: 0) {
             DataStatusBar()
@@ -66,7 +82,8 @@ struct MapScreen: View {
                 modeSwitch.padding(12)
             }
             NearestCard(origin: origin,
-                        nearest: nearest,
+                        nearest: target,
+                        isChosen: isChosen,
                         picking: picking,
                         waitingForGPS: location.isAllowed && location.location == nil && manualOrigin == nil,
                         onUseGPS: locateMe,
@@ -74,6 +91,7 @@ struct MapScreen: View {
                         onCancelPick: { picking = false },
                         onClearManual: { manualOrigin = nil },
                         onShow: { focus(on: $0) },
+                        onBackToNearest: backToNearest,
                         onMore: { showList = true })
         }
         .background(Palette.paper)
@@ -84,6 +102,10 @@ struct MapScreen: View {
                 centerWhenLocated = false
                 showOriginAndNearest()
             }
+        }
+        .onChange(of: selection) { _, sel in
+            // Tapping a point on the map (or in the list) makes it the target.
+            if case .point(let p) = sel { chosen = p }
         }
         .onChange(of: connectivity.isOnline) { _, online in
             if !online, mode == .apple { mode = .scheme }
@@ -139,7 +161,7 @@ struct MapScreen: View {
                           selectedID: selection?.id,
                           camera: $camera,
                           origin: origin,
-                          routeTarget: nearest?.point.position,
+                          routeTarget: target?.point.position,
                           picking: picking,
                           onPick: setManualOrigin,
                           onSelect: { selection = $0 })
@@ -148,7 +170,7 @@ struct MapScreen: View {
                          position: $applePosition,
                          selectedID: appleSelection,
                          origin: origin,
-                         routeTarget: nearest?.point.position,
+                         routeTarget: target?.point.position,
                          picking: picking,
                          onPick: setManualOrigin,
                          onCameraChange: { camera = SchemeCamera(region: $0, size: mapSize) })
@@ -188,6 +210,7 @@ struct MapScreen: View {
     // MARK: Location
 
     private func locateMe() {
+        chosen = nil
         manualOrigin = nil
         picking = false
         if location.isDenied {
@@ -205,6 +228,7 @@ struct MapScreen: View {
 
     private func setManualOrigin(_ p: CGPoint) {
         manualOrigin = p
+        chosen = nil
         picking = false
         showOriginAndNearest()
     }
@@ -223,6 +247,12 @@ struct MapScreen: View {
             cam = SchemeCamera(center: o.position, scale: 0.1)
         }
         move(to: cam)
+    }
+
+    private func backToNearest() {
+        chosen = nil
+        selection = nil
+        showOriginAndNearest()
     }
 
     private func move(to cam: SchemeCamera) {

@@ -76,6 +76,8 @@ enum Distance {
 struct NearestCard: View {
     let origin: Origin?
     let nearest: NearbyPoint?
+    /// true when `nearest` is a point the user chose, not the nearest one.
+    var isChosen = false
     let picking: Bool
     let waitingForGPS: Bool
     var onUseGPS: () -> Void
@@ -83,6 +85,7 @@ struct NearestCard: View {
     var onCancelPick: () -> Void
     var onClearManual: () -> Void
     var onShow: (ReceptionPoint) -> Void
+    var onBackToNearest: () -> Void = {}
     var onMore: () -> Void
 
     @EnvironmentObject private var location: LocationService
@@ -113,7 +116,7 @@ struct NearestCard: View {
         let bearing = Distance.bearing(from: origin.position, to: nearest.point.position ?? origin.position)
         return VStack(alignment: .leading, spacing: 10) {
             HStack {
-                MetaLabel(text: L10n.tr("nearest.title") + " · "
+                MetaLabel(text: L10n.tr(isChosen ? "nearest.chosen" : "nearest.title") + " · "
                           + L10n.tr(origin.source == .gps ? "nearest.byGPS" : "nearest.byManual"))
                 Spacer()
                 if origin.source == .manual {
@@ -155,12 +158,16 @@ struct NearestCard: View {
             .accessibilityHint(L10n.tr("nearest.show.hint"))
 
             HStack(spacing: 16) {
+                if isChosen {
+                    Button(L10n.tr("nearest.backToNearest"), action: onBackToNearest)
+                }
                 Button(L10n.tr("nearest.more"), action: onMore)
                 if origin.source == .gps {
                     Button(L10n.tr("nearest.pickOnMap"), action: onPick)
                 }
             }
             .font(.footnote.weight(.semibold))
+            .multilineTextAlignment(.leading)
         }
     }
 
