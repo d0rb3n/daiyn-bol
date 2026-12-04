@@ -6,8 +6,11 @@ import SwiftUI
 /// receives the map area being viewed (said openly in the data map).
 struct AppleMapView: View {
     let points: [ReceptionPoint]
+    /// Empty when the pharmacy filter is off.
+    let pharmacies: [Pharmacy]
     @Binding var position: MapCameraPosition
-    @Binding var selectedID: Int?
+    /// The same ids as MapSelection.id: "p12" for a point, "ph3" for a pharmacy.
+    @Binding var selectedID: String?
     var origin: Origin?
     var routeTarget: CGPoint?
     var picking: Bool
@@ -20,12 +23,21 @@ struct AppleMapView: View {
             Map(position: $position, selection: $selectedID) {
                 UserAnnotation()
 
+                // Pharmacies first, so official points are drawn above them.
+                ForEach(pharmacies) { ph in
+                    Marker(ph.name.isEmpty ? L10n.tr("pharmacy.unnamed") : ph.name,
+                           systemImage: "cross.fill",
+                           coordinate: CLLocationCoordinate2D(latitude: ph.lat, longitude: ph.lon))
+                        .tint(settings.monoIcons ? Color.black : Palette.pharmacy)
+                        .tag("ph\(ph.id)")
+                }
+
                 ForEach(points) { p in
                     if let lat = p.lat, let lon = p.lon {
                         Marker(p.name, systemImage: p.category.symbol,
                                coordinate: CLLocationCoordinate2D(latitude: lat, longitude: lon))
                             .tint(settings.monoIcons ? Color.black : p.category.color)
-                            .tag(p.id)
+                            .tag("p\(p.id)")
                     }
                 }
 

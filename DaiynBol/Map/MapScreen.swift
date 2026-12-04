@@ -172,6 +172,7 @@ struct MapScreen: View {
                           onSelect: { selection = $0 })
         case .apple:
             AppleMapView(points: visiblePoints,
+                         pharmacies: showPharmacies ? data.pharmacies : [],
                          position: $applePosition,
                          selectedID: appleSelection,
                          origin: origin,
@@ -182,15 +183,18 @@ struct MapScreen: View {
         }
     }
 
-    /// Apple Maps selects by point id; the sheet works with MapSelection.
-    private var appleSelection: Binding<Int?> {
+    /// Apple Maps selects by MapSelection.id; the sheet works with MapSelection.
+    private var appleSelection: Binding<String?> {
         Binding(
-            get: { if case .point(let p) = selection { p.id } else { nil } },
+            get: { selection?.id },
             set: { id in
-                if let id, let p = data.points.first(where: { $0.id == id }) {
+                guard let id else { selection = nil; return }
+                if id.hasPrefix("ph"), let n = Int(id.dropFirst(2)),
+                   let ph = data.pharmacies.first(where: { $0.id == n }) {
+                    selection = .pharmacy(ph)
+                } else if id.hasPrefix("p"), let n = Int(id.dropFirst(1)),
+                          let p = data.points.first(where: { $0.id == n }) {
                     selection = .point(p)
-                } else if id == nil, case .point = selection {
-                    selection = nil
                 }
             })
     }
