@@ -6,6 +6,11 @@ struct DaiynBolApp: App {
     @StateObject private var connectivity = Connectivity()
     @StateObject private var location = LocationService()
 
+    init() {
+        // Become the notification delegate before iOS delivers a tapped drill alarm.
+        _ = Drill.shared
+    }
+
     var body: some Scene {
         WindowGroup {
             RootView()

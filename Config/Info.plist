@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Merged with the keys Xcode generates (GENERATE_INFOPLIST_FILE). Only keys
+	     that have no INFOPLIST_KEY_ build setting live here. Translations are in
+	     DaiynBol/Resources/InfoPlist.xcstrings. -->
+	<key>NSAlarmKitUsageDescription</key>
+	<string>Used only for the practice alarm you start yourself: it rings at the time you chose, even when the phone is locked.</string>
+</dict>
+</plist>

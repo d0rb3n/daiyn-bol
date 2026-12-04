@@ -19,6 +19,8 @@ SDG 11.5 / 11.b, Sendai Framework.
 **Prepare**
 - Emergency bag checklist based on the advice of the Kazakhstan Emergency Ministry and the Almaty Emergency Department, with official items marked.
 - A separate "if this is about you" group (glasses, hearing aids, children, pets) that is not counted in the progress.
+- Practice alarm: start it with a 10 s, 30 s or 1 min delay, then close the app or lock the phone. On iOS 26 and later it rings as a system alarm (AlarmKit), like the Clock app: it fills the lock screen and sounds even on silent mode, in Focus and with the app closed. "Open" starts the full alarm in the app (flashing screen, flashlight, vibration and siren, clearly marked as a drill); "Switch off" opens the map at the nearest point. On older iOS a notification with a siren is used instead. The siren is made by `tools/make_siren.py`.
+- The app says plainly that real warnings come from the Emergency Department (sirens, SMS, radio, TV) and that it does not receive them.
 
 **Help** — works without internet
 - Step-by-step guides: "It is shaking now", "After the shaking", "If you are trapped".

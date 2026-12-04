@@ -10,6 +10,7 @@ struct MapScreen: View {
 
     @EnvironmentObject private var location: LocationService
     @EnvironmentObject private var connectivity: Connectivity
+    @ObservedObject private var drill = Drill.shared
 
     @State private var camera = SchemeCamera.almaty
     @State private var applePosition: MapCameraPosition = .automatic
@@ -95,7 +96,11 @@ struct MapScreen: View {
                         onMore: { showList = true })
         }
         .background(Palette.paper)
-        .onAppear { location.start() }
+        .onAppear {
+            location.start()
+            showNearestAfterDrill()
+        }
+        .onChange(of: drill.wantsNearest) { _, _ in showNearestAfterDrill() }
         .onDisappear { location.stop() }
         .onChange(of: location.location) { _, _ in
             if centerWhenLocated, manualOrigin == nil, origin != nil {
@@ -247,6 +252,15 @@ struct MapScreen: View {
             cam = SchemeCamera(center: o.position, scale: 0.1)
         }
         move(to: cam)
+    }
+
+    /// After a practice alarm: show where the user is and the nearest point.
+    private func showNearestAfterDrill() {
+        guard drill.wantsNearest else { return }
+        drill.wantsNearest = false
+        chosen = nil
+        selection = nil
+        if manualOrigin != nil { showOriginAndNearest() } else { locateMe() }
     }
 
     private func backToNearest() {

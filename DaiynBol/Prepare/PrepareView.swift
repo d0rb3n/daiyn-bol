@@ -15,6 +15,7 @@ struct PrepareView: View {
             DataStatusBar()
             ScrollView {
                 VStack(alignment: .leading, spacing: 24) {
+                    DrillCard()
                     header
                     ForEach(GoBag.groups) { group in
                         GroupSection(group: group)
