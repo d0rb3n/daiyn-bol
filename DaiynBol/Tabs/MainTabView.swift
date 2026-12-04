@@ -19,7 +19,7 @@ struct MainTabView: View {
             .tabItem { Label(L10n.tr("tab.help"), systemImage: "cross.case") }
 
             TabScreen(titleKey: "tab.sos") {
-                ComingSoonView(icon: "sos", titleKey: "sos.soon.title", bodyKey: "sos.soon.body")
+                SOSView()
             }
             .tabItem { Label(L10n.tr("tab.sos"), systemImage: "sos") }
         }

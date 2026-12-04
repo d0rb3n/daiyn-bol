@@ -7798,6 +7798,259 @@
         }
       }
     },
+    "sos.a11y.started": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SOS signal is on"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сигнал SOS включён"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "SOS белгісі қосылды"
+          }
+        }
+      }
+    },
+    "sos.battery": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "battery %ld%%"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "заряд %ld%%"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "заряд %ld%%"
+          }
+        }
+      }
+    },
+    "sos.intro": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If you are trapped or need to be found, turn on the signal. The phone will send SOS in Morse code (· · · — — — · · ·) with light, sound, the screen and vibration. It starts only when you press the button."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Если вас завалило или вас нужно найти, включите сигнал. Телефон будет подавать SOS азбукой Морзе (· · · — — — · · ·) светом, звуком, экраном и вибрацией. Включается только по вашей кнопке."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Үйінді астында қалсаңыз немесе сізді табу керек болса, белгіні қосыңыз. Телефон Морзе әліпбиімен SOS (· · · — — — · · ·) белгісін жарықпен, дыбыспен, экранмен және дірілмен береді. Тек сіз батырманы басқанда қосылады."
+          }
+        }
+      }
+    },
+    "sos.noTorch": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This device has no flashlight."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "На этом устройстве нет фонарика."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Бұл құрылғыда қалта шам жоқ."
+          }
+        }
+      }
+    },
+    "sos.opt.light": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flashlight"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Фонарик"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Қалта шам"
+          }
+        }
+      }
+    },
+    "sos.opt.screen": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flashing screen"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Мигающий экран"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Жыпылықтайтын экран"
+          }
+        }
+      }
+    },
+    "sos.opt.screen.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No more than 2 flashes a second. Turn it off if flashing light is dangerous for you."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не чаще 2 вспышек в секунду. Выключите, если мигающий свет вам опасен."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Секундына 2 жарқылдан артық емес. Жыпылықтаған жарық сізге қауіпті болса, өшіріңіз."
+          }
+        }
+      }
+    },
+    "sos.opt.sound": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loud sound"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Громкий звук"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Қатты дыбыс"
+          }
+        }
+      }
+    },
+    "sos.opt.vibration": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vibration"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вибрация"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Діріл"
+          }
+        }
+      }
+    },
+    "sos.options": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What to use"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чем подавать сигнал"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Белгіні немен беру"
+          }
+        }
+      }
+    },
+    "sos.running": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signal on for %@"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сигнал идёт %@"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Белгі %@ бойы жүріп тұр"
+          }
+        }
+      }
+    },
     "sos.soon.body": {
       "extractionState": "manual",
       "localizations": {
@@ -7840,6 +8093,213 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "SOS белгісі және оқу дабылы"
+          }
+        }
+      }
+    },
+    "sos.start": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn on the signal"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Включить сигнал"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Белгіні қосу"
+          }
+        }
+      }
+    },
+    "sos.start.a11y": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn on SOS signal"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Включить сигнал SOS"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "SOS белгісін қосу"
+          }
+        }
+      }
+    },
+    "sos.start.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flashlight, loud sound, flashing screen and vibration"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Фонарик, громкий звук, мигающий экран и вибрация"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Қалта шам, қатты дыбыс, жыпылықтайтын экран және діріл"
+          }
+        }
+      }
+    },
+    "sos.stop": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Остановить"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Тоқтату"
+          }
+        }
+      }
+    },
+    "sos.stop.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turns off light, sound and vibration"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выключает свет, звук и вибрацию"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Жарықты, дыбысты және дірілді өшіреді"
+          }
+        }
+      }
+    },
+    "sos.tip.battery": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The signal uses the battery quickly. If no one is near, turn it off and save the charge for when you hear people."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сигнал быстро тратит заряд. Если рядом никого нет, выключите его и включайте, когда слышите людей."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Белгі зарядты тез жұмсайды. Жақын жерде ешкім болмаса, өшіріп қойып, адамдарды естігенде қосыңыз."
+          }
+        }
+      }
+    },
+    "sos.tip.knock": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Also knock on a pipe or wall and use a whistle."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Также стучите по трубе или стене и свистите в свисток."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Сондай-ақ құбырды немесе қабырғаны қағып, ысқырық үрлеңіз."
+          }
+        }
+      }
+    },
+    "sos.tip.volume": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn the volume up with the side buttons. The sound plays even in silent mode."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Прибавьте громкость боковыми кнопками. Звук играет даже в беззвучном режиме."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Бүйірдегі батырмалармен дыбысты қатайтыңыз. Дыбыс үнсіз режимде де ойнайды."
+          }
+        }
+      }
+    },
+    "sos.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signal for rescuers"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сигнал для спасателей"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Құтқарушыларға белгі"
           }
         }
       }
