@@ -32,7 +32,13 @@ SDG 11.5 / 11.b, Sendai Framework.
 - Text size, bold text, high contrast and black map icons for colour-blind users, all inside the app.
 - A data map showing what is stored on the phone, and one button to delete it all.
 
-**Coming next:** SOS screen (flashlight and sound signal, started only by the user).
+**SOS**
+- One button sends SOS in Morse code (· · · — — — · · ·) with the flashlight, a loud whistle-like tone (plays even on silent), the screen and vibration, until you stop it.
+- Starts only when you press it. The screen stays on and shows a button to call 112.
+- The screen flashes no more than twice a second, and each signal can be switched off.
+
+**Icon**
+- A seismogram line that turns into the Alatau mountains, in light, dark and tinted versions. Drawn by `tools/make_icon.swift`: run `swift tools/make_icon.swift DaiynBol/Assets.xcassets/AppIcon.appiconset` to rebuild it.
 
 ## Principles
 
