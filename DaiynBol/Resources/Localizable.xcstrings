@@ -2830,6 +2830,1938 @@
         }
       }
     },
+    "guide.after.aftershocks": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expect strong aftershocks."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ждите сильных повторных толчков."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Күшті қайталама сілкіністерді күтіңіз."
+          }
+        }
+      }
+    },
+    "guide.after.aftershocks.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The first 2–3 hours are the most dangerous. Don't go into damaged buildings."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Опаснее всего первые 2–3 часа. Не заходите в повреждённые здания."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Алғашқы 2–3 сағат ең қауіпті. Зақымданған ғимараттарға кірмеңіз."
+          }
+        }
+      }
+    },
+    "guide.after.bag": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Take your emergency bag and documents."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Возьмите тревожный чемоданчик и документы."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Төтенше жағдай сөмкесін және құжаттарды алыңыз."
+          }
+        }
+      }
+    },
+    "guide.after.exit": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leave the building: only by the stairs."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выходите из здания — только по лестнице."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ғимараттан шығыңыз — тек баспалдақпен."
+          }
+        }
+      }
+    },
+    "guide.after.exit.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Put on shoes: there may be glass. Make sure the stairs are not damaged."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Наденьте обувь: может быть стекло. Убедитесь, что лестница не повреждена."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Аяқ киім киіңіз: шыны болуы мүмкін. Баспалдақтың зақымданбағанына көз жеткізіңіз."
+          }
+        }
+      }
+    },
+    "guide.after.help": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Help children, older people, people with disabilities and neighbours."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Помогите детям, пожилым, людям с инвалидностью и соседям."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Балаларға, қарттарға, мүгедектігі бар адамдарға және көршілерге көмектесіңіз."
+          }
+        }
+      }
+    },
+    "guide.after.injuries": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check yourself and those nearby. Give first aid."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проверьте себя и тех, кто рядом. Окажите первую помощь."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Өзіңізді және жаныңыздағыларды тексеріңіз. Алғашқы көмек көрсетіңіз."
+          }
+        }
+      }
+    },
+    "guide.after.intro": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When the ground has stopped moving."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Когда земля перестала двигаться."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Жер қозғалуын тоқтатқанда."
+          }
+        }
+      }
+    },
+    "guide.after.phone": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Call only if it is urgent: rescuers need the lines. Text your family instead."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Звоните только по срочным делам — линии нужны спасателям. Близким лучше напишите SMS."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Тек шұғыл жағдайда қоңырау шалыңыз — желі құтқарушыларға керек. Жақындарыңызға SMS жазған дұрыс."
+          }
+        }
+      }
+    },
+    "guide.after.point": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Go to a reception point or an open space."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Идите к пункту сбора или на открытое место."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Жиналу пунктіне немесе ашық жерге барыңыз."
+          }
+        }
+      }
+    },
+    "guide.after.point.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The nearest point is on the Map tab. It works without internet."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ближайший пункт — во вкладке «Карта». Она работает без интернета."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ең жақын пункт — «Карта» бөлімінде. Ол интернетсіз жұмыс істейді."
+          }
+        }
+      }
+    },
+    "guide.after.rumors": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Don't believe or forward rumours."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не верьте слухам и не пересылайте их."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Қауесетке сенбеңіз және оны таратпаңыз."
+          }
+        }
+      }
+    },
+    "guide.after.rumors.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nobody can predict the next tremor. Listen to official news: radio and the Emergency Department."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Следующий толчок никто не может предсказать. Слушайте официальные сообщения: радио, ДЧС."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Келесі сілкіністі ешкім болжай алмайды. Ресми хабарларды тыңдаңыз: радио, ТЖД."
+          }
+        }
+      }
+    },
+    "guide.after.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "After the shaking"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "После толчков"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Сілкіністен кейін"
+          }
+        }
+      }
+    },
+    "guide.after.utilities": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If you smell gas or see damaged wiring, turn off the gas, water and electricity. Don't use open flames."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Если пахнет газом или повреждена проводка — перекройте газ, воду и электричество. Не пользуйтесь открытым огнём."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Газ иісі шықса немесе сымдар зақымданса — газды, суды және электрді өшіріңіз. Ашық от қолданбаңыз."
+          }
+        }
+      }
+    },
+    "guide.bleeding.call": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Call 103 or 112, or ask someone to call."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Позвоните 103 или 112, или попросите кого-то позвонить."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "103 немесе 112-ге қоңырау шалыңыз немесе біреуден сұраңыз."
+          }
+        }
+      }
+    },
+    "guide.bleeding.intro": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heavy bleeding can kill within minutes. Act at once."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сильное кровотечение опасно для жизни уже через несколько минут. Действуйте сразу."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Қатты қан кету бірнеше минутта өмірге қауіп төндіреді. Бірден әрекет етіңіз."
+          }
+        }
+      }
+    },
+    "guide.bleeding.more": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If the cloth soaks through, don't remove it: put more on top and bandage tightly."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Если ткань промокла — не снимайте её: положите сверху ещё и туго забинтуйте."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Мата суланса — алмаңыз: үстіне тағы салып, тығыз таңыңыз."
+          }
+        }
+      }
+    },
+    "guide.bleeding.press": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Press hard on the wound with a clean cloth."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сильно прижмите рану чистой тканью."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Жараны таза матамен қатты басыңыз."
+          }
+        }
+      }
+    },
+    "guide.bleeding.press.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep pressing without stopping. Use gloves or a plastic bag if you have them."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Давите не отпуская. Если есть, наденьте перчатки или пакет на руку."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Жібермей басып тұрыңыз. Болса, қолғап немесе пакет киіңіз."
+          }
+        }
+      }
+    },
+    "guide.bleeding.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heavy bleeding"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сильное кровотечение"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Қатты қан кету"
+          }
+        }
+      }
+    },
+    "guide.bleeding.tourniquet": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only if bleeding from an arm or leg does not stop: a tourniquet 5–7 cm above the wound."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Только если кровь из руки или ноги не останавливается — жгут на 5–7 см выше раны."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Тек қолдан немесе аяқтан қан тоқтамаса — жараның 5–7 см жоғары жағына бұрау салыңыз."
+          }
+        }
+      }
+    },
+    "guide.bleeding.tourniquet.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write down the time it was applied and tell the doctors. Don't cover the tourniquet."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Запишите время наложения и скажите его медикам. Не закрывайте жгут одеждой."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Салған уақытты жазып, дәрігерлерге айтыңыз. Бұрауды киіммен жаппаңыз."
+          }
+        }
+      }
+    },
+    "guide.burns.cool": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cool the burn under cool running water for 20 minutes."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Охлаждайте ожог под прохладной проточной водой 20 минут."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Күйікті салқын ағын судың астында 20 минут салқындатыңыз."
+          }
+        }
+      }
+    },
+    "guide.burns.cool.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not ice and not icy water."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не льдом и не ледяной водой."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Мұзбен және мұздай сумен емес."
+          }
+        }
+      }
+    },
+    "guide.burns.cover": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cover loosely with cling film or a clean cloth. For a large burn, call 103."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Неплотно накройте пищевой плёнкой или чистой тканью. При большом ожоге вызовите 103."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Тағамдық үлдірмен немесе таза матамен еркін жабыңыз. Күйік үлкен болса, 103-ке қоңырау шалыңыз."
+          }
+        }
+      }
+    },
+    "guide.burns.intro": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "From fire, hot water or steam."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "От огня, кипятка или пара."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Оттан, қайнаған судан немесе будан."
+          }
+        }
+      }
+    },
+    "guide.burns.noOil": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Don't put oil, butter, sour cream or ointments on it. Don't pop blisters."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не мажьте маслом, сметаной и мазями. Не прокалывайте пузыри."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Май, қаймақ, жақпа жақпаңыз. Көпіршіктерді жармаңыз."
+          }
+        }
+      }
+    },
+    "guide.burns.rings": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove rings, watches and tight clothing near the burn, unless stuck to the skin."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Снимите кольца, часы и тесную одежду рядом с ожогом, если они не прилипли."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Күйік маңындағы сақина, сағат, тар киімді шешіңіз, егер теріге жабысып қалмаса."
+          }
+        }
+      }
+    },
+    "guide.burns.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Burns"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ожоги"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Күйік"
+          }
+        }
+      }
+    },
+    "guide.crush.intro": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When an arm, leg or body is pinned by debris."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Когда руку, ногу или тело прижало обломками."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Қолды, аяқты немесе денені сынықтар басып қалғанда."
+          }
+        }
+      }
+    },
+    "guide.crush.long": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pinned for more than 15 minutes: don't free them yourself. Call 112 at once."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Придавлен больше 15 минут — не освобождайте сами. Сразу звоните 112."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "15 минуттан көп басылып қалса — өзіңіз босатпаңыз. Бірден 112-ге қоңырау шалыңыз."
+          }
+        }
+      }
+    },
+    "guide.crush.long.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "After a long time under weight, sudden release can be dangerous to life. Rescuers and doctors must do it."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "После долгого сдавливания резкое освобождение может быть опасно для жизни. Это должны делать спасатели и медики."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ұзақ басылып қалғаннан кейін кенет босату өмірге қауіпті болуы мүмкін. Мұны құтқарушылар мен дәрігерлер жасауы керек."
+          }
+        }
+      }
+    },
+    "guide.crush.short": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pinned for less than 15 minutes: free the person if it is safe."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Придавлен меньше 15 минут — освободите, если это безопасно."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "15 минуттан аз басылып қалса — қауіпсіз болса, босатыңыз."
+          }
+        }
+      }
+    },
+    "guide.crush.short.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Then treat injuries: bleeding first."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Потом помогайте с травмами: сначала кровотечение."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Содан кейін жарақаттарға көмектесіңіз: алдымен қан кету."
+          }
+        }
+      }
+    },
+    "guide.crush.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crushed under weight"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Придавило тяжестью"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ауыр зат басып қалды"
+          }
+        }
+      }
+    },
+    "guide.crush.watch": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stay with the person, keep them warm and talk to them."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Будьте рядом, укройте, чтобы не замёрз, разговаривайте с ним."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Жанында болыңыз, тоңбас үшін жабыңыз, сөйлесіп отырыңыз."
+          }
+        }
+      }
+    },
+    "guide.fracture.call": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Call 103."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вызовите 103."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "103-ке қоңырау шалыңыз."
+          }
+        }
+      }
+    },
+    "guide.fracture.fix": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep it still as it is: support it with a scarf, clothes or a board."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Зафиксируйте в том положении, как есть: шарфом, одеждой, дощечкой."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Сол қалпында бекітіңіз: шарфпен, киіммен, тақтайшамен."
+          }
+        }
+      }
+    },
+    "guide.fracture.intro": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pain, swelling, an odd shape of the limb."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Боль, отёк, необычная форма руки или ноги."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ауырсыну, ісіну, қол-аяқтың әдеттен тыс пішіні."
+          }
+        }
+      }
+    },
+    "guide.fracture.nostraighten": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Don't try to straighten the limb."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не пытайтесь выпрямить руку или ногу."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Қолды немесе аяқты түзетуге тырыспаңыз."
+          }
+        }
+      }
+    },
+    "guide.fracture.still": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Don't move the person unless there is danger."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не перемещайте человека, если нет опасности."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Қауіп болмаса, адамды орнынан қозғалтпаңыз."
+          }
+        }
+      }
+    },
+    "guide.fracture.still.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Especially if the back or neck hurts: the spine may be injured."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Особенно если болит спина или шея: может быть травма позвоночника."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Әсіресе арқа немесе мойын ауырса: омыртқа жарақаты болуы мүмкін."
+          }
+        }
+      }
+    },
+    "guide.fracture.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fracture"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Перелом"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Сынық"
+          }
+        }
+      }
+    },
+    "guide.shaking.away": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stay away from windows, wardrobes, chandeliers and heavy furniture."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Подальше от окон, шкафов, люстр и тяжёлой мебели."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Терезеден, шкафтан, аспа шамнан және ауыр жиһаздан аулақ болыңыз."
+          }
+        }
+      }
+    },
+    "guide.shaking.calm": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Don't panic."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не паникуйте."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Абдырамаңыз."
+          }
+        }
+      }
+    },
+    "guide.shaking.calm.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "From the first tremor to dangerous swaying there are usually 15–20 seconds. Panic hurts more people than the shaking itself."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "От первых толчков до опасных колебаний обычно 15–20 секунд. Паника калечит больше людей, чем сами толчки."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Алғашқы сілкіністен қауіпті тербеліске дейін әдетте 15–20 секунд болады. Дүрбелең сілкіністің өзінен көп адамға зиян келтіреді."
+          }
+        }
+      }
+    },
+    "guide.shaking.car": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In a car: stop in an open place and stay inside until the shaking stops."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "В машине — остановитесь на открытом месте и оставайтесь внутри, пока толчки не прекратятся."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Көлікте — ашық жерде тоқтап, сілкініс біткенше ішінде отырыңыз."
+          }
+        }
+      }
+    },
+    "guide.shaking.cover": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get under a sturdy table, or by an inner load-bearing wall or in a corner. Cover your head with your arms."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Укройтесь под крепким столом или встаньте у внутренней несущей стены, в углу. Закройте голову руками."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Берік үстелдің астына тығылыңыз немесе ішкі көтергіш қабырғаның жанына, бұрышқа тұрыңыз. Басыңызды қолыңызбен жабыңыз."
+          }
+        }
+      }
+    },
+    "guide.shaking.fire": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Don't light matches, candles or lighters: gas may be leaking."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не зажигайте спички, свечи и зажигалки: может быть утечка газа."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Сіріңке, шам, оттық жақпаңыз: газ шығып жатуы мүмкін."
+          }
+        }
+      }
+    },
+    "guide.shaking.ground": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On the ground floor with the exit close by: go out quickly to an open space, away from buildings."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "На первом этаже и выход рядом — быстро выйдите на открытое место, подальше от зданий."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Бірінші қабатта болсаңыз және шығатын есік жақын болса — тез ашық жерге, ғимараттардан алысқа шығыңыз."
+          }
+        }
+      }
+    },
+    "guide.shaking.intro": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What to do during the tremors."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Что делать во время толчков."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Сілкініс кезінде не істеу керек."
+          }
+        }
+      }
+    },
+    "guide.shaking.kids": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If children are with you, cover them with your body."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Если рядом дети — укройте их собой."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Қасыңызда балалар болса — оларды өзіңізбен жабыңыз."
+          }
+        }
+      }
+    },
+    "guide.shaking.outside": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Outside: move to an open space, away from buildings, balconies, cornices and wires."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "На улице — уйдите на открытое место, подальше от зданий, балконов, карнизов и проводов."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Көшеде — ашық жерге, ғимараттардан, балкондардан, карниздерден және сымдардан алыс кетіңіз."
+          }
+        }
+      }
+    },
+    "guide.shaking.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It is shaking now"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Трясёт сейчас"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Қазір сілкініп жатыр"
+          }
+        }
+      }
+    },
+    "guide.shaking.upper": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On the 2nd floor or higher: stay inside."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "На втором этаже и выше — оставайтесь внутри."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Екінші қабатта және одан жоғары — ішінде қалыңыз."
+          }
+        }
+      }
+    },
+    "guide.shaking.upper.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stairs and lifts are the most dangerous places during tremors. Never use the lift."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Лестницы и лифты во время толчков — самые опасные места. Лифтом не пользуйтесь никогда."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Сілкініс кезінде баспалдақ пен лифт — ең қауіпті жер. Лифтті ешқашан пайдаланбаңыз."
+          }
+        }
+      }
+    },
+    "guide.trapped.calm": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stay calm and look around. Give yourself first aid if you can."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сохраняйте спокойствие, оцените обстановку. Если можете, окажите себе первую помощь."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Сабыр сақтаңыз, жағдайды бағалаңыз. Мүмкін болса, өзіңізге алғашқы көмек көрсетіңіз."
+          }
+        }
+      }
+    },
+    "guide.trapped.dust": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cover your mouth and nose with cloth against dust."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Закройте рот и нос тканью от пыли."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Шаңнан аузыңыз бен мұрныңызды матамен жабыңыз."
+          }
+        }
+      }
+    },
+    "guide.trapped.intro": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rescuers look for people. Help them find you."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Спасатели ищут людей. Помогите им вас найти."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Құтқарушылар адамдарды іздейді. Оларға сізді табуға көмектесіңіз."
+          }
+        }
+      }
+    },
+    "guide.trapped.knock": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Knock on a pipe or wall, use a whistle."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Стучите по трубе или стене, свистите в свисток."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Құбырды немесе қабырғаны қағыңыз, ысқырық үрлеңіз."
+          }
+        }
+      }
+    },
+    "guide.trapped.knock.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shout only when you hear people close by: it saves strength and keeps dust out of your lungs."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Кричите, только когда слышите людей рядом: так вы бережёте силы и не вдыхаете пыль."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Жақын жерде адамдарды естігенде ғана айғайлаңыз: осылай күш сақтайсыз және шаң жұтпайсыз."
+          }
+        }
+      }
+    },
+    "guide.trapped.noflame": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Don't light a fire: there may be gas."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не зажигайте огонь: может быть газ."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "От жақпаңыз: газ болуы мүмкін."
+          }
+        }
+      }
+    },
+    "guide.trapped.phone": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Call 112 or text your family."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Позвоните 112 или напишите SMS близким."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "112-ге қоңырау шалыңыз немесе жақындарыңызға SMS жазыңыз."
+          }
+        }
+      }
+    },
+    "guide.trapped.phone.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save the battery: lower the brightness and close other apps."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Берегите заряд: убавьте яркость, закройте другие приложения."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Зарядты үнемдеңіз: жарықтықты азайтып, басқа қосымшаларды жабыңыз."
+          }
+        }
+      }
+    },
+    "guide.trapped.still": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Move carefully so the debris doesn't shift."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Двигайтесь осторожно, чтобы не сдвинуть обломки."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Сынықтар қозғалмас үшін абайлап қимылдаңыз."
+          }
+        }
+      }
+    },
+    "guide.trapped.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If you are trapped"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Если вас завалило"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Үйінді астында қалсаңыз"
+          }
+        }
+      }
+    },
+    "guide.unconscious.breathing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Breathing: turn them on their side and call 103."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дышит — поверните на бок и вызовите 103."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Тыныс алып жатса — бүйіріне аударып, 103-ке қоңырау шалыңыз."
+          }
+        }
+      }
+    },
+    "guide.unconscious.breathing.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stay close and keep checking the breathing until help arrives."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Оставайтесь рядом и проверяйте дыхание, пока не приедет помощь."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Көмек келгенше жанында болып, тынысын тексеріп тұрыңыз."
+          }
+        }
+      }
+    },
+    "guide.unconscious.check": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Call to the person loudly and tap their shoulders."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Громко окликните человека и потрясите за плечи."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Адамды қатты дауыстап шақырып, иығынан сілкіңіз."
+          }
+        }
+      }
+    },
+    "guide.unconscious.check.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilt the head back and look, listen and feel for normal breathing for up to 10 seconds."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Запрокиньте голову и до 10 секунд смотрите, слушайте и чувствуйте, дышит ли он нормально."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Басын шалқайтып, 10 секундқа дейін қалыпты тыныс алып жатқанын қараңыз, тыңдаңыз, сезіңіз."
+          }
+        }
+      }
+    },
+    "guide.unconscious.cpr": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not breathing: call 103 or 112 on speaker and start chest compressions."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не дышит — позвоните 103 или 112 на громкой связи и начните давить на грудь."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Тыныс алмаса — 103 немесе 112-ге дауыс зорайтқышпен қоңырау шалып, кеудеге басуды бастаңыз."
+          }
+        }
+      }
+    },
+    "guide.unconscious.cpr.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Centre of the chest, straight arms, 5–6 cm deep, 100–120 times a minute. Don't stop until help arrives. The dispatcher will guide you."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Центр груди, руки прямые, на 5–6 см, 100–120 раз в минуту. Не останавливайтесь до приезда помощи. Диспетчер подскажет."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Кеуденің ортасы, қол түзу, 5–6 см тереңдікке, минутына 100–120 рет. Көмек келгенше тоқтамаңыз. Диспетчер айтып отырады."
+          }
+        }
+      }
+    },
+    "guide.unconscious.intro": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "First check that it is safe for you to approach."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сначала убедитесь, что подходить безопасно для вас."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Алдымен жақындау өзіңізге қауіпсіз екеніне көз жеткізіңіз."
+          }
+        }
+      }
+    },
+    "guide.unconscious.safe": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Look around: no falling debris, wires or fire."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Осмотритесь: нет ли падающих обломков, проводов, огня."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Айналаңызға қараңыз: құлап жатқан сынық, сым, от жоқ па."
+          }
+        }
+      }
+    },
+    "guide.unconscious.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unconscious person"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Человек без сознания"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Есінен танған адам"
+          }
+        }
+      }
+    },
+    "help.call": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Call %@"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Позвонить %@"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ нөміріне қоңырау"
+          }
+        }
+      }
+    },
+    "help.call.a11y": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Call %@, %@"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Позвонить %@, %@"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ нөміріне қоңырау, %@"
+          }
+        }
+      }
+    },
+    "help.disclaimer": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This is a short reminder, not a replacement for a first-aid course or instructions from rescuers. In danger, call 112. Not an official app of the Emergency Ministry."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Это короткая памятка, а не замена курсам первой помощи и указаниям спасателей. При опасности звоните 112. Приложение не является официальным приложением МЧС."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Бұл қысқа жадынама, алғашқы көмек курсы мен құтқарушылардың нұсқауын алмастырмайды. Қауіп төнсе, 112-ге қоңырау шалыңыз. Қосымша ТЖМ-нің ресми қосымшасы емес."
+          }
+        }
+      }
+    },
+    "help.numbers.footer": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calls are free. 112 works even without a SIM card, without signal from your operator or with no money on the account. Say what happened, the address or a landmark, how many people are hurt, and your number."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Звонки бесплатные. 112 работает даже без SIM-карты, без сети своего оператора и при нулевом балансе. Скажите, что случилось, адрес или ориентир, сколько пострадавших и свой номер."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Қоңырау тегін. 112 SIM-картасыз, өз операторыңыздың желісі болмаса да, теңгерім нөл болса да жұмыс істейді. Не болғанын, мекенжайды немесе бағдарды, қанша адам зардап шеккенін және нөміріңізді айтыңыз."
+          }
+        }
+      }
+    },
+    "help.section.firstAid": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "First aid"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Первая помощь"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Алғашқы көмек"
+          }
+        }
+      }
+    },
+    "help.section.myths": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check yourself"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проверьте себя"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Өзіңізді тексеріңіз"
+          }
+        }
+      }
+    },
+    "help.section.numbers": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Emergency numbers"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Экстренные номера"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Шұғыл нөмірлер"
+          }
+        }
+      }
+    },
+    "help.section.quake": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Earthquake"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Землетрясение"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Жер сілкінісі"
+          }
+        }
+      }
+    },
     "help.soon.body": {
       "extractionState": "manual",
       "localizations": {
@@ -2872,6 +4804,52 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Не істеу керек және алғашқы көмек"
+          }
+        }
+      }
+    },
+    "help.sources": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sources"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Источники"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Дереккөздер"
+          }
+        }
+      }
+    },
+    "help.step.a11y": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Step %ld"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Шаг %ld"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%ld-қадам"
           }
         }
       }
@@ -3727,6 +5705,374 @@
         }
       }
     },
+    "myth.candle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If the power is off, light a candle."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Если нет света — зажгите свечу."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Жарық болмаса — шам жағыңыз."
+          }
+        }
+      }
+    },
+    "myth.candle.fact": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "After an earthquake gas pipes may leak. Use a flashlight or your phone light."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "После землетрясения может течь газ. Пользуйтесь фонариком или фонарём телефона."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Жер сілкінісінен кейін газ шығуы мүмкін. Қалта шамын немесе телефон шамын пайдаланыңыз."
+          }
+        }
+      }
+    },
+    "myth.doorway": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The doorway is the safest place."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Безопаснее всего в дверном проёме."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ең қауіпсіз жер — есік ойығы."
+          }
+        }
+      }
+    },
+    "myth.doorway.fact": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In modern buildings a doorway is no stronger than a wall, and it doesn't protect you from falling objects. A sturdy table or an inner load-bearing wall is better."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "В современных домах проём не прочнее стены и не защищает от падающих предметов. Лучше крепкий стол или внутренняя несущая стена."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Қазіргі үйлерде есік ойығы қабырғадан берік емес және құлаған заттардан қорғамайды. Берік үстел немесе ішкі көтергіш қабырға жақсырақ."
+          }
+        }
+      }
+    },
+    "myth.lift": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The lift is faster."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "На лифте быстрее."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Лифтпен жылдамырақ."
+          }
+        }
+      }
+    },
+    "myth.lift.fact": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A lift can stop at any moment and you will be trapped. Use only the stairs, and only after the tremors."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Лифт может остановиться в любой момент, и вы окажетесь в ловушке. Только лестница и только после толчков."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Лифт кез келген сәтте тоқтап, сіз қамалып қаласыз. Тек баспалдақ және тек сілкіністен кейін."
+          }
+        }
+      }
+    },
+    "myth.predict": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Someone knows when the next big tremor will be."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Кто-то знает, когда будет следующий сильный толчок."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Келесі күшті сілкіністің қашан болатынын біреу біледі."
+          }
+        }
+      }
+    },
+    "myth.predict.fact": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nobody can predict the exact time of an earthquake. Messages like \"tonight at 3 it will shake\" are rumours: don't forward them."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Точное время землетрясения никто предсказать не может. Сообщения «сегодня в 3 ночи тряхнёт» — слухи, не пересылайте их."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Жер сілкінісінің нақты уақытын ешкім болжай алмайды. «Бүгін түнгі 3-те сілкінеді» деген хабарлар — қауесет, оларды таратпаңыз."
+          }
+        }
+      }
+    },
+    "myth.runout": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Run outside at once, whatever floor you are on."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Надо сразу бежать на улицу с любого этажа."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Қай қабатта болсаңыз да, бірден көшеге жүгіру керек."
+          }
+        }
+      }
+    },
+    "myth.runout.fact": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On the 2nd floor and higher, stay inside during tremors: stairs are dangerous, and glass and bricks fall by the walls outside. Leave after the shaking stops."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Со второго этажа и выше во время толчков оставайтесь внутри: лестницы опасны, а у стен снаружи падают стёкла и кирпичи. Выходите, когда толчки прекратятся."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Екінші қабаттан бастап сілкініс кезінде ішінде қалыңыз: баспалдақ қауіпті, ал сыртта қабырға жанына шыны мен кірпіш құлайды. Сілкініс біткенде шығыңыз."
+          }
+        }
+      }
+    },
+    "myth.triangle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lie down next to furniture in the \"triangle of life\"."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ложитесь рядом с мебелью в «треугольник жизни»."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Жиһаздың жанына «өмір үшбұрышына» жатыңыз."
+          }
+        }
+      }
+    },
+    "myth.triangle.fact": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Most injuries come from falling and flying objects, and the \"triangle\" does not protect from them. Seismologists consider this advice wrong."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Большинство травм — от падающих и летящих предметов, от них «треугольник» не защищает. Сейсмологи считают этот совет ошибочным."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Жарақаттың көбі құлаған және ұшқан заттардан болады, «үшбұрыш» олардан қорғамайды. Сейсмологтар бұл кеңесті қате деп санайды."
+          }
+        }
+      }
+    },
+    "myths.a11y.fact": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fact"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Факт"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Дерек"
+          }
+        }
+      }
+    },
+    "myths.a11y.myth": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Myth"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Миф"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Аңыз"
+          }
+        }
+      }
+    },
+    "myths.intro": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Some popular advice can cause harm. Here is what rescuers advise instead."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Некоторые популярные советы могут навредить. Вот что советуют спасатели."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Кейбір танымал кеңестер зиян келтіруі мүмкін. Құтқарушылар мынаны ұсынады."
+          }
+        }
+      }
+    },
+    "myths.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Myths and facts"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Мифы и факты"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Аңыздар мен деректер"
+          }
+        }
+      }
+    },
     "nearest.byGPS": {
       "extractionState": "manual",
       "localizations": {
@@ -4091,6 +6437,236 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "жаяу ≈ %ld мин"
+          }
+        }
+      }
+    },
+    "number.101": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fire service"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пожарная служба"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Өрт сөндіру қызметі"
+          }
+        }
+      }
+    },
+    "number.101.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fire, smoke, people trapped."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пожар, дым, люди в завале."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Өрт, түтін, үйінді астында қалған адамдар."
+          }
+        }
+      }
+    },
+    "number.102": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Police"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Полиция"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Полиция"
+          }
+        }
+      }
+    },
+    "number.102.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crime, looting, missing people."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Преступление, мародёрство, пропал человек."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Қылмыс, тонау, адам жоғалды."
+          }
+        }
+      }
+    },
+    "number.103": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ambulance"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скорая помощь"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Жедел жәрдем"
+          }
+        }
+      }
+    },
+    "number.103.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Injuries, a person is unconscious or not breathing."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Травмы, человек без сознания или не дышит."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Жарақат, адам есінен танды немесе тыныс алмайды."
+          }
+        }
+      }
+    },
+    "number.104": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gas emergency"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Аварийная газовая служба"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Газ апаттық қызметі"
+          }
+        }
+      }
+    },
+    "number.104.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Smell of gas, damaged gas pipe."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Запах газа, повреждена газовая труба."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Газ иісі, газ құбыры зақымданған."
+          }
+        }
+      }
+    },
+    "number.112": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Single emergency line"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Единая служба спасения"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Бірыңғай құтқару қызметі"
+          }
+        }
+      }
+    },
+    "number.112.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Any emergency. Works without a SIM card."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Любая экстренная ситуация. Работает без SIM-карты."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Кез келген төтенше жағдай. SIM-картасыз жұмыс істейді."
           }
         }
       }
@@ -5264,6 +7840,144 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "SOS белгісі және оқу дабылы"
+          }
+        }
+      }
+    },
+    "source.dchs": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Emergency Department of Almaty Region, \"Rules of behaviour during earthquakes\", gov.kz, 13.03.2023."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ДЧС Алматинской области, «Правила поведения при землетрясениях», gov.kz, 13.03.2023."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Алматы облысының ТЖД, «Жер сілкінісі кезіндегі мінез-құлық ережелері», gov.kz, 13.03.2023."
+          }
+        }
+      }
+    },
+    "source.egov": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "egov.kz, \"Rules of behaviour during an earthquake\" and \"Emergency number 112\"."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "egov.kz, «Правила поведения при землетрясении» и «Экстренный номер 112»."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "egov.kz, «Жер сілкінісі кезіндегі мінез-құлық ережелері» және «112 шұғыл нөмірі»."
+          }
+        }
+      }
+    },
+    "source.ifrc": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IFRC International First Aid, Resuscitation and Education Guidelines 2020 (Red Cross and Red Crescent)."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Международные рекомендации МФОКК и КП по первой помощи и реанимации, 2020 (Красный Крест и Красный Полумесяц)."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ХҚҚ және ҚАҚҚ Халықаралық алғашқы көмек және реанимация ұсынымдары, 2020 (Қызыл Крест және Қызыл Жарты Ай)."
+          }
+        }
+      }
+    },
+    "source.ready": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FEMA Ready.gov, \"Earthquakes\" (USA)."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FEMA Ready.gov, «Earthquakes» (США)."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "FEMA Ready.gov, «Earthquakes» (АҚШ)."
+          }
+        }
+      }
+    },
+    "source.stjohn": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "St John Ambulance (UK), \"Crush injuries\"."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "St John Ambulance (Великобритания), «Crush injuries»."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "St John Ambulance (Ұлыбритания), «Crush injuries»."
+          }
+        }
+      }
+    },
+    "source.usgs": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "U.S. Geological Survey (USGS), FAQ on the \"triangle of life\" and earthquake prediction."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Геологическая служба США (USGS), ответы о «треугольнике жизни» и прогнозе землетрясений."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "АҚШ геологиялық қызметі (USGS), «өмір үшбұрышы» және жер сілкінісін болжау туралы жауаптар."
           }
         }
       }

@@ -14,7 +14,7 @@ struct MainTabView: View {
             .tabItem { Label(L10n.tr("tab.prepare"), systemImage: "checklist") }
 
             TabScreen(titleKey: "tab.help") {
-                ComingSoonView(icon: "cross.case", titleKey: "help.soon.title", bodyKey: "help.soon.body")
+                HelpView()
             }
             .tabItem { Label(L10n.tr("tab.help"), systemImage: "cross.case") }
 

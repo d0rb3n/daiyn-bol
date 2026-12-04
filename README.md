@@ -14,12 +14,13 @@ SDG 11.5 / 11.b, Sendai Framework.
 |---|---|---|
 | 0 | Open data: 384 official reception points + OSM map layers | done |
 | 1 | App shell: 3 languages, onboarding & consent, settings, delete-all-data, data sources | done |
-| 2 | Offline scheme map with points | next |
-| 3 | GPS, nearest point, compass, Apple Maps | |
-| 4 | "Shaking now / after shaking", myths & facts | |
-| 5 | Checklist, family plan, "I'm safe" SMS | |
-| 6 | First aid, emergency numbers | |
-| 7 | SOS and accessibility drill | |
+| 2 | Offline scheme map with points | done |
+| 3 | GPS, nearest point, compass, Apple Maps | done |
+| 4 | "Shaking now / after shaking", myths & facts | done |
+| 5 | Emergency bag checklist (family plan and "I'm safe" SMS postponed) | done |
+| 6 | First aid, emergency numbers | done |
+| — | In-app display settings: text size, bold text, high contrast, black map icons | done |
+| 7 | SOS and accessibility drill | next |
 | 8 | Polish, accessibility audit, docs | |
 
 ## Principles
